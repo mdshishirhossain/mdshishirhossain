@@ -4,7 +4,7 @@
 
 I build software around practical problems: making university transport easier to follow, supporting research fieldwork, and managing institutional information. My work spans user interfaces, APIs, structured data, testing, and the operational details that matter after an application is built.
 
-[Portfolio](https://md-shishir-hossain-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/md-shishir-hossain-8a7260196/) · [Email](mailto:mdshishirhossain3@gmail.com)
+[Portfolio](https://mdshishirhossain.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/md-shishir-hossain-8a7260196/) · [Email](mailto:mdshishirhossain3@gmail.com)
 
 ## Selected engineering work
 
@@ -42,4 +42,4 @@ I also have experience with visual and logo design. My primary focus on this pro
 - **Nirapod:** in use for research fieldwork; the production survey and participant data are not public portfolio demos.
 - **University website:** live — the Laravel redevelopment has served [npiub.edu.bd](https://npiub.edu.bd/) since 11 December 2026.
 
-For project details, start with the three case studies above or visit my [portfolio](https://md-shishir-hossain-portfolio.vercel.app/).
+For project details, start with the three case studies above or visit my [portfolio](https://mdshishirhossain.vercel.app/).
