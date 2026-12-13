@@ -40,6 +40,6 @@ I also have experience with visual and logo design. My primary focus on this pro
 
 - **UniBus Live:** previously demonstrated; the earlier hosted backend is offline, so no live demo is claimed here.
 - **Nirapod:** in use for research fieldwork; the production survey and participant data are not public portfolio demos.
-- **University website:** the current public university domain is not proof that the separate Laravel redevelopment has completed production cutover.
+- **University website:** live — the Laravel redevelopment has served [npiub.edu.bd](https://npiub.edu.bd/) since 11 December 2026.
 
 For project details, start with the three case studies above or visit my [portfolio](https://md-shishir-hossain-portfolio.vercel.app/).

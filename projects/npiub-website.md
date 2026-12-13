@@ -5,11 +5,11 @@
 **Role:** Website Developer · **Period:** June 2026–present  
 **Stack:** Laravel 12 · PHP · Filament 4 · Blade · Tailwind CSS · MySQL/MariaDB · Alpine/Livewire  
 **Workstream:** Public-facing institutional website, administration, legacy-data migration and quality engineering  
-**Release status:** The private repository documents staging and deployment preparation; **a verified production cutover for this Laravel redevelopment is not established.**
+**Release status:** **Live.** This Laravel redevelopment has served the official domain, npiub.edu.bd, since 11 December 2026, after review on a separate copy of the site.
 
-[← Return to portfolio](../README.md) · [Existing official university website](https://npiub.edu.bd/)
+[← Return to portfolio](../README.md) · [Live site](https://npiub.edu.bd/)
 
-> **Link clarification:** The official domain identifies the university's current public website. It is **not** presented here as independent proof that this specific Laravel redevelopment is already live.
+> **Status update (13 December 2026):** the production cutover described below as a future step took place on 11 December 2026. Sections 06–08 still describe the repository as it was when this case study was first written; section 07 records what changed at launch.
 
 ---
 
@@ -145,7 +145,9 @@ The intended safety invariants are:
 - Verify staging behavior and content before any eventual production cutover.
 - Preserve a rollback path.
 
-**Current reporting boundary:** the university website can be visited publicly, but the repository still documents a separate go-live/cutover phase. A candidate should not present that domain as a verified live demo of the rebuild without checking which version is running and obtaining any necessary institutional permission.
+**At launch (11 December 2026):** after the content and behaviour had been checked on a separate review copy, the rebuild replaced the previous site on npiub.edu.bd.
+
+**After launch:** changes merged to the main branch deploy themselves. Each push first runs the full Pest suite (913 tests passing on 13 December 2026), then copies only the changed files to the review site and to production, checks that the home page and the admin panel still respond, and restores the previous files by itself if either check fails. A change to the database schema or to PHP dependencies is refused by the automatic path and needs a deliberate manual release.
 
 ## 08 / Evidence matrix
 
