@@ -1,32 +1,34 @@
 {
   "_note": "Edit this file, then run: python3 tools/build_assets.py",
+  "name": "Md. Shishir Hossain",
+  "headline": "Full-Stack Developer · Laravel · Node.js · Next.js · React Native",
+  "pitch": "Full-stack developer who ships software people rely on.",
+  "stack_line": "LARAVEL · NODE.JS · NEXT.JS · REACT NATIVE",
+  "announcement": {
+    "tag": "NOW LIVE",
+    "text": "npiub.edu.bd · Laravel rebuild"
+  },
   "availability": "Open to full-time & freelance",
-  "roles": [
-    "Builds production web apps.",
-    "Ships real-time systems.",
-    "Tests before it deploys."
-  ],
-  "tagline": "A live university website, real-time bus tracking, research fieldwork.",
-  "career_line": [
+  "availability_short": "Open to work",
+  "portfolio": "mdshishirhossain.vercel.app",
+  "hero_chips": [
     {
-      "year": "2022",
-      "name": "BSc CSE begins"
+      "icon": "✓",
+      "text": "913 automated tests",
+      "color": "a2"
     },
     {
-      "year": "2026",
-      "name": "UniBus Live"
+      "icon": "●",
+      "text": "Live since 11 Dec 2026",
+      "color": "a1"
     },
     {
-      "year": "2026",
-      "name": "Nirapod"
-    },
-    {
-      "year": "DEC 2026",
-      "name": "npiub.edu.bd",
-      "live": true
+      "icon": "◆",
+      "text": "a11y issues 95 → 0",
+      "color": "a3"
     }
   ],
-  "metrics": [
+  "specs": [
     {
       "value": "913",
       "label": "automated tests",
@@ -48,16 +50,103 @@
       "source": "BSc CSE · NPIUB"
     }
   ],
-  "projects": {
+  "products": {
     "npiub": {
-      "status": "LIVE · npiub.edu.bd"
+      "kicker": "01 · FLAGSHIP",
+      "name": [
+        "NPI University",
+        "website"
+      ],
+      "status": "LIVE · npiub.edu.bd",
+      "summary": "The official university website, rebuilt in Laravel and Filament. Live since 11 December 2026.",
+      "features": [
+        "Staff publishing in Filament",
+        "Repeatable legacy-data importer",
+        "913 automated tests · a11y issues 95 → 0"
+      ],
+      "tech": [
+        "Laravel 12",
+        "Filament 4",
+        "Livewire",
+        "Tailwind",
+        "MySQL",
+        "Pest"
+      ]
     },
     "unibus": {
-      "status": "Pilot-tested on Android"
+      "kicker": "02 · REAL-TIME TRANSPORT",
+      "name": "UniBus Live",
+      "status": "Pilot-tested on Android",
+      "summary": "Live bus positions and arrival estimates for a university campus.",
+      "tech": [
+        "Next.js",
+        "React Native",
+        "Socket.IO",
+        "Redis"
+      ]
     },
     "nirapod": {
-      "status": "In use · research study"
+      "kicker": "03 · RESEARCH FIELDWORK",
+      "name": "Nirapod",
+      "status": "In use · research study",
+      "summary": "A Bangla-first research survey with explicit consent and progress that survives a lost connection.",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL"
+      ]
     }
+  },
+  "releases": [
+    {
+      "version": "v1.0",
+      "date": "11 DEC 2026",
+      "title": "npiub.edu.bd is live",
+      "badge": "RELEASED",
+      "color": "a1",
+      "notes": [
+        "Laravel 12 + Filament 4 rebuild of the official university site",
+        "913 automated tests · flagged a11y issues 95 → 0",
+        "Repeatable legacy-data importer, reviewed on a copy first"
+      ]
+    },
+    {
+      "version": "v0.3",
+      "date": "2026",
+      "title": "Nirapod",
+      "badge": "IN USE",
+      "color": "rose",
+      "notes": [
+        "Bangla-first research survey with explicit consent",
+        "Progress survives a lost connection; exports omit contact identifiers"
+      ]
+    },
+    {
+      "version": "v0.2",
+      "date": "2026",
+      "title": "UniBus Live",
+      "badge": "PILOT",
+      "color": "a2",
+      "notes": [
+        "Real-time bus tracking: GPS feeds, trips and arrival estimates",
+        "Next.js · React Native · Node.js · Socket.IO · Redis"
+      ]
+    },
+    {
+      "version": "v0.1",
+      "date": "2022",
+      "title": "init",
+      "badge": "STARTED",
+      "color": "a3",
+      "notes": [
+        "Began BSc CSE at NPI University of Bangladesh"
+      ]
+    }
+  ],
+  "next": {
+    "lead": "Your team?",
+    "text": "Open to full-time roles and freelance projects."
   },
   "stack": [
     {
@@ -201,103 +290,26 @@
       ]
     }
   ],
-  "principles": [
+  "checklist": [
     {
       "title": "Test what could break",
-      "lines": [
-        "Run the import twice and check",
-        "for duplicates. A first success",
-        "can hide a retry bug."
-      ]
+      "text": "Run the import twice and check for duplicates. A first success can hide a retry bug."
     },
     {
       "title": "Make releases reversible",
-      "lines": [
-        "Review on a separate copy, keep",
-        "a rollback path, and record",
-        "what was deployed."
-      ]
+      "text": "Review on a separate copy, keep a rollback path, and record what was deployed."
     },
     {
       "title": "Say what data means",
-      "lines": [
-        "A map marker needs its source",
-        "and age. An arrival estimate",
-        "needs its confidence."
-      ]
+      "text": "A map marker needs its source and age. An arrival estimate needs its confidence."
     },
     {
       "title": "Be honest about status",
-      "lines": [
-        "Each case study separates what",
-        "was built, what was tested and",
-        "what was not verified."
-      ]
+      "text": "Each case study separates what was built, what was tested and what was not verified."
     }
   ],
-  "headline": "Full-Stack Developer · Laravel · Node.js · Next.js · React Native",
-  "career_graph": {
-    "start": {
-      "title": "init",
-      "sub": "2022 · BSc CSE"
-    },
-    "branches": [
-      {
-        "name": "feat/unibus-live",
-        "color": "a2",
-        "lane": -1,
-        "from": 0,
-        "to": 2,
-        "commits": [
-          {
-            "title": "live GPS + ETA"
-          }
-        ],
-        "merge": {
-          "title": "merge UniBus Live",
-          "sub": "2026 · pilot-tested"
-        }
-      },
-      {
-        "name": "feat/nirapod",
-        "color": "rose",
-        "lane": 1,
-        "from": 1,
-        "to": 3,
-        "commits": [
-          {
-            "title": "consent + offline"
-          }
-        ],
-        "merge": {
-          "title": "merge Nirapod",
-          "sub": "2026 · in use"
-        }
-      },
-      {
-        "name": "feat/npiub-rebuild",
-        "color": "a3",
-        "lane": -1,
-        "from": 2.25,
-        "to": 5,
-        "commits": [
-          {
-            "title": "legacy importer",
-            "sub": "Jun 2026"
-          },
-          {
-            "title": "913 tests"
-          },
-          {
-            "title": "a11y 95→0"
-          }
-        ],
-        "merge": {
-          "title": "release npiub.edu.bd",
-          "sub": "11 Dec 2026",
-          "tag": "v1.0"
-        }
-      }
-    ]
-  }
+  "cta": [
+    "Let’s ship something",
+    "people rely on."
+  ]
 }
