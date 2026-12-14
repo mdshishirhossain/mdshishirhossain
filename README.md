@@ -10,7 +10,6 @@
   <a href="https://mdshishirhossain.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-c5f25b?style=for-the-badge&labelColor=0b0b0c"></a>
   <a href="https://www.linkedin.com/in/md-shishir-hossain-8a7260196/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0b0c"></a>
   <a href="mailto:mdshishirhossain3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0c"></a>
-  <a href="https://npiub.edu.bd/"><img alt="Live project" src="https://img.shields.io/badge/Live-npiub.edu.bd-818cf8?style=for-the-badge&labelColor=0b0b0c"></a>
 </p>
 
 <picture>
