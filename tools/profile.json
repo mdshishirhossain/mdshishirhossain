@@ -2,11 +2,30 @@
   "_note": "Edit this file, then run: python3 tools/build_assets.py",
   "availability": "Open to full-time & freelance",
   "roles": [
-    "Full-stack developer.",
-    "Laravel & Filament engineer.",
-    "Builds real-time systems."
+    "Builds production web apps.",
+    "Ships real-time systems.",
+    "Tests before it deploys."
   ],
   "tagline": "A live university website, real-time bus tracking, research fieldwork.",
+  "career_line": [
+    {
+      "year": "2022",
+      "name": "BSc CSE begins"
+    },
+    {
+      "year": "2026",
+      "name": "UniBus Live"
+    },
+    {
+      "year": "2026",
+      "name": "Nirapod"
+    },
+    {
+      "year": "DEC 2026",
+      "name": "npiub.edu.bd",
+      "live": true
+    }
+  ],
   "metrics": [
     {
       "value": "913",
@@ -40,6 +59,148 @@
       "status": "In use · research study"
     }
   },
+  "stack": [
+    {
+      "group": "WEB & API",
+      "evidence": "npiub.edu.bd · UniBus · Nirapod",
+      "items": [
+        [
+          "siTypescript",
+          "TypeScript"
+        ],
+        [
+          "siJavascript",
+          "JavaScript"
+        ],
+        [
+          "siReact",
+          "React"
+        ],
+        [
+          "siNextdotjs",
+          "Next.js"
+        ],
+        [
+          "siNodedotjs",
+          "Node.js"
+        ],
+        [
+          "siExpress",
+          "Express"
+        ],
+        [
+          "siPhp",
+          "PHP"
+        ],
+        [
+          "siLaravel",
+          "Laravel"
+        ],
+        [
+          "siFilament",
+          "Filament"
+        ],
+        [
+          "siLivewire",
+          "Livewire"
+        ],
+        [
+          "siAlpinedotjs",
+          "Alpine.js"
+        ],
+        [
+          "siTailwindcss",
+          "Tailwind CSS"
+        ]
+      ]
+    },
+    {
+      "group": "MOBILE & REAL-TIME",
+      "evidence": "UniBus Live",
+      "items": [
+        [
+          "siReact",
+          "React Native"
+        ],
+        [
+          "siSocketdotio",
+          "Socket.IO"
+        ],
+        [
+          "siRedis",
+          "Redis"
+        ]
+      ]
+    },
+    {
+      "group": "DATA & DELIVERY",
+      "evidence": "across all projects",
+      "items": [
+        [
+          "siPostgresql",
+          "PostgreSQL"
+        ],
+        [
+          "siPrisma",
+          "Prisma"
+        ],
+        [
+          "siMysql",
+          "MySQL / MariaDB"
+        ],
+        [
+          "siGit",
+          "Git"
+        ],
+        [
+          "siGithub",
+          "GitHub"
+        ],
+        [
+          "siGithubactions",
+          "GitHub Actions"
+        ],
+        [
+          "siVercel",
+          "Vercel"
+        ],
+        [
+          null,
+          "Pest"
+        ],
+        [
+          null,
+          "Playwright"
+        ]
+      ]
+    },
+    {
+      "group": "PORTFOLIO SITE",
+      "evidence": "mdshishirhossain.vercel.app",
+      "items": [
+        [
+          "siNextdotjs",
+          "Next.js 16"
+        ],
+        [
+          "siPayloadcms",
+          "Payload CMS"
+        ],
+        [
+          "siNeon",
+          "Neon Postgres"
+        ],
+        [
+          "siVercel",
+          "Vercel Blob"
+        ],
+        [
+          "siTailwindcss",
+          "Tailwind 4"
+        ]
+      ]
+    }
+  ],
   "principles": [
     {
       "title": "Test what could break",
@@ -74,20 +235,7 @@
       ]
     }
   ],
-  "location": {
-    "label": "BASED IN",
-    "place": "Bangladesh",
-    "detail": "UTC+6 · remote-friendly"
-  },
-  "highlight": {
-    "title": "npiub.edu.bd",
-    "lines": [
-      "Laravel + Filament rebuild of the",
-      "university's official website."
-    ],
-    "since": "live since 11 Dec 2026",
-    "status": "NOW LIVE"
-  },
+  "headline": "Full-Stack Developer · Laravel · Node.js · Next.js · React Native",
   "career_graph": {
     "start": {
       "title": "init",
@@ -151,107 +299,5 @@
         }
       }
     ]
-  },
-  "orbit": [
-    {
-      "ring": "Laravel stack",
-      "items": [
-        [
-          "siLaravel",
-          "Laravel"
-        ],
-        [
-          "siPhp",
-          "PHP"
-        ],
-        [
-          "siFilament",
-          "Filament"
-        ],
-        [
-          "siLivewire",
-          "Livewire"
-        ]
-      ]
-    },
-    {
-      "ring": "Interfaces",
-      "items": [
-        [
-          "siTypescript",
-          "TypeScript"
-        ],
-        [
-          "siReact",
-          "React"
-        ],
-        [
-          "siNextdotjs",
-          "Next.js"
-        ],
-        [
-          "siTailwindcss",
-          "Tailwind"
-        ],
-        [
-          "siAlpinedotjs",
-          "Alpine.js"
-        ],
-        [
-          "siReact",
-          "React Native"
-        ]
-      ]
-    },
-    {
-      "ring": "Data · real-time · delivery",
-      "items": [
-        [
-          "siPostgresql",
-          "PostgreSQL"
-        ],
-        [
-          "siMysql",
-          "MySQL"
-        ],
-        [
-          "siPrisma",
-          "Prisma"
-        ],
-        [
-          "siRedis",
-          "Redis"
-        ],
-        [
-          "siSocketdotio",
-          "Socket.IO"
-        ],
-        [
-          "siNodedotjs",
-          "Node.js"
-        ],
-        [
-          "siExpress",
-          "Express"
-        ],
-        [
-          "siGit",
-          "Git"
-        ],
-        [
-          "siGithubactions",
-          "Actions"
-        ],
-        [
-          "siVercel",
-          "Vercel"
-        ]
-      ]
-    }
-  ],
-  "testing": [
-    "Pest",
-    "Playwright",
-    "axe-core"
-  ]
+  }
 }

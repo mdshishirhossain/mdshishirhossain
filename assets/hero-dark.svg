@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 500" width="1280" height="500" role="img" aria-label="Md. Shishir Hossain — full-stack developer. Career line from BSc CSE in 2022 to npiub.edu.bd going live in December 2026.">
+<defs>
+  <linearGradient id="nameg" x1="0" x2="1"><stop offset="0" stop-color="#c5f25b"/><stop offset="1" stop-color="#5eead4"/></linearGradient>
+  <linearGradient id="lineg" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="0.5" stop-color="#5eead4"/><stop offset="1" stop-color="#c5f25b"/></linearGradient>
+  <radialGradient id="b1"><stop offset="0" stop-color="#c5f25b" stop-opacity="0.275"/><stop offset="1" stop-color="#c5f25b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="b2"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.30250000000000005"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <radialGradient id="b3"><stop offset="0" stop-color="#5eead4" stop-opacity="0.22000000000000003"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.096"/></pattern>
+  <radialGradient id="fadeR" cx="0.7" cy="0.45" r="0.75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+  <mask id="dm"><rect width="1280" height="500" fill="url(#fadeR)"/></mask>
+  <clipPath id="card"><rect width="1280" height="500" rx="24"/></clipPath>
+  <style>
+    .drift1{animation:d1 18s ease-in-out infinite alternate} .drift2{animation:d2 22s ease-in-out infinite alternate} .drift3{animation:d3 26s ease-in-out infinite alternate}
+    @keyframes d1{to{transform:translate(120px,40px)}} @keyframes d2{to{transform:translate(-140px,-30px)}} @keyframes d3{to{transform:translate(60px,-50px)}}
+    .flow{stroke-dasharray:6 14;animation:f 1.6s linear infinite} @keyframes f{to{stroke-dashoffset:-40}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:r 2s ease-out infinite} @keyframes r{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+    .blink{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+    .pulse{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}
+    .rise{animation:u .9s cubic-bezier(.2,.7,.2,1) both} .rise2{animation:u .9s .15s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes u{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+</defs>
+<g clip-path="url(#card)">
+  <rect width="1280" height="500" fill="#07080b"/>
+  <circle class="drift1" cx="1000" cy="120" r="360" fill="url(#b1)"/>
+  <circle class="drift2" cx="250" cy="430" r="380" fill="url(#b2)"/>
+  <circle class="drift3" cx="700" cy="40" r="300" fill="url(#b3)"/>
+  <rect width="1280" height="500" fill="url(#dots)" mask="url(#dm)"/>
+</g>
+<rect x="0.5" y="0.5" width="1279" height="499" rx="24" fill="none" stroke="#1f232c"/>
+<!-- top bar -->
+<text x="64" y="63" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.6" fill="#c5f25b">FULL-STACK DEVELOPER · LARAVEL · NODE.JS · NEXT.JS · REACT NATIVE</text>
+<g font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
+  <rect x="901" y="38" width="315" height="38" rx="19" fill="#0f1116" fill-opacity="0.85" stroke="#1f232c"/>
+  <circle class="pulse" cx="923" cy="57" r="5" fill="#c5f25b"/>
+  <text x="937" y="62" fill="#f5f5f4">Open to full-time &amp; freelance</text>
+</g>
+<!-- name -->
+<g>
+  <text x="60" y="190" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-4" fill="#f5f5f4">Md. Shishir</text>
+  <text x="60" y="284" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-4" fill="url(#nameg)">Hossain<tspan fill="#f5f5f4">.</tspan></text>
+</g>
+<g>
+  <text x="64" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#c5f25b">›</text>
+  <clipPath id="rc0"><rect x="96" y="312" height="50" width="0">
+  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.11;0.30;0.333;1" values="0;496;496;0;0"/></rect></clipPath>
+<text clip-path="url(#rc0)" x="98" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#f5f5f4">Builds production web apps.<tspan fill="#c5f25b" class="blink">▍</tspan></text><clipPath id="rc1"><rect x="96" y="312" height="50" width="0">
+  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.333;0.444;0.63;0.666;1" values="0;0;445;445;0;0"/></rect></clipPath>
+<text clip-path="url(#rc1)" x="98" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#f5f5f4">Ships real-time systems.<tspan fill="#c5f25b" class="blink">▍</tspan></text><clipPath id="rc2"><rect x="96" y="312" height="50" width="0">
+  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.666;0.777;0.96;1" values="0;0;445;445;0"/></rect></clipPath>
+<text clip-path="url(#rc2)" x="98" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#f5f5f4">Tests before it deploys.<tspan fill="#c5f25b" class="blink">▍</tspan></text>
+</g>
+<text x="64" y="430" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#a1a1aa">A live university website, real-time bus tracking, research fieldwork.</text>
+<!-- career line -->
+<path d="M 840 410 L 930 410 L 980 360 L 1060 360 L 1110 310 L 1110 240 L 1170 180 L 1226 180" fill="none" stroke="#1f232c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 840 410 L 930 410 L 980 360 L 1060 360 L 1110 310 L 1110 240 L 1170 180 L 1226 180" fill="none" stroke="url(#lineg)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 840 410 L 930 410 L 980 360 L 1060 360 L 1110 310 L 1110 240 L 1170 180 L 1226 180" fill="none" stroke="#07080b" stroke-opacity="0.55" stroke-width="2" class="flow"/>
+<circle cx="870" cy="410" r="8" fill="#07080b" stroke="#f5f5f4" stroke-width="3"/><text x="870" y="446" text-anchor="middle" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#a1a1aa">2022</text>
+<text x="870" y="468" text-anchor="middle" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f5f5f4">BSc CSE begins</text><circle cx="1020" cy="360" r="8" fill="#07080b" stroke="#f5f5f4" stroke-width="3"/><text x="1020" y="396" text-anchor="middle" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#a1a1aa">2026</text>
+<text x="1020" y="418" text-anchor="middle" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f5f5f4">UniBus Live</text><circle cx="1110" cy="275" r="8" fill="#07080b" stroke="#f5f5f4" stroke-width="3"/><text x="1088" y="271" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#a1a1aa">2026</text>
+<text x="1088" y="293" text-anchor="end" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f5f5f4">Nirapod</text><circle cx="1200" cy="180" r="12" fill="none" stroke="#c5f25b" stroke-width="2" class="ring"/>
+<circle cx="1200" cy="180" r="9" fill="#c5f25b"/>
+<text x="1204" y="122" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="1.5" fill="#c5f25b">● LIVE · DEC 2026</text>
+<text x="1204" y="150" text-anchor="end" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f5f5f4">npiub.edu.bd</text>
+<g><circle r="16" fill="#c5f25b" fill-opacity="0.25"/><circle r="7" fill="#f5f5f4"/>
+<animateMotion dur="7s" repeatCount="indefinite" path="M 840 410 L 930 410 L 980 360 L 1060 360 L 1110 310 L 1110 240 L 1170 180 L 1226 180"/></g>
+</svg>

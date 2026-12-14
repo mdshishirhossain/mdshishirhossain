@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 190" width="1280" height="190" role="img" aria-label="913 automated tests; flagged accessibility issues reduced from 95 to 0; npiub.edu.bd live since December 2026; CGPA 3.83 out of 4.00.">
+<defs><linearGradient id="mg" x1="0" x2="1"><stop offset="0" stop-color="#4d7c0f"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<style>.t{animation:u .8s cubic-bezier(.2,.7,.2,1) both}@keyframes u{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+<g style="animation-delay:0.00s">
+<rect x="1" y="1" width="302" height="188" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+<rect x="25" y="1" width="56" height="3" rx="1.5" fill="url(#mg)"/>
+<text x="25" y="86" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2" fill="url(#mg)">913</text>
+<text x="25" y="124" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#111113">automated tests</text>
+<text x="25" y="156" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#57534e">NPIUB website · Pest</text></g><g style="animation-delay:0.12s">
+<rect x="321" y="1" width="302" height="188" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+<rect x="345" y="1" width="56" height="3" rx="1.5" fill="url(#mg)"/>
+<text x="345" y="86" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2" fill="url(#mg)">95→0</text>
+<text x="345" y="124" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#111113">flagged a11y issues</text>
+<text x="345" y="156" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#57534e">axe-core scan · 15 page types</text></g><g style="animation-delay:0.24s">
+<rect x="641" y="1" width="302" height="188" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+<rect x="665" y="1" width="56" height="3" rx="1.5" fill="url(#mg)"/>
+<text x="665" y="86" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2" fill="url(#mg)">Dec ’26</text>
+<text x="665" y="124" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#111113">npiub.edu.bd went live</text>
+<text x="665" y="156" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#57534e">reviewed on a copy first</text></g><g style="animation-delay:0.36s">
+<rect x="961" y="1" width="302" height="188" rx="20" fill="#ffffff" stroke="#e7e5e4"/>
+<rect x="985" y="1" width="56" height="3" rx="1.5" fill="url(#mg)"/>
+<text x="985" y="86" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-2" fill="url(#mg)">3.83</text>
+<text x="985" y="124" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#111113">CGPA out of 4.00</text>
+<text x="985" y="156" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#57534e">BSc CSE · NPIUB</text></g></svg>
