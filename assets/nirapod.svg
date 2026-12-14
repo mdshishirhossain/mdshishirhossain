@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="Nirapod research survey platform">
+<defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#18181b" stroke-width="1"/></pattern>
+<style>.pulse{animation:p 2s ease-in-out infinite}@keyframes p{0%,100%{opacity:1}50%{opacity:.25}}@media (prefers-reduced-motion: reduce){.pulse,.move{animation:none}}</style></defs>
+<rect width="800" height="440" rx="16" fill="#0b0b0c"/><rect width="800" height="440" rx="16" fill="url(#g)"/>
+<g transform="translate(70 34)"><rect width="372" height="300" rx="22" fill="#141416" stroke="#232327"/>
+<text x="20" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">RESEARCH SURVEY · 3 / 4</text>
+<rect x="20" y="54" width="332" height="6" rx="3" fill="#27272a"/><rect x="20" y="54" width="249" height="6" rx="3" fill="#c5f25b"/>
+<g transform="translate(20 78)"><g transform="translate(0 0)"><rect width="332" height="38" rx="9" fill="#0b0b0c" stroke="#232327"/>
+<text x="14" y="24" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fafafa">Consent recorded</text>
+<text x="318" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c5f25b">✓ synced</text></g><g transform="translate(0 48)"><rect width="332" height="38" rx="9" fill="#0b0b0c" stroke="#232327"/>
+<text x="14" y="24" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fafafa">Section 1 · Background</text>
+<text x="318" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c5f25b">✓ synced</text></g><g transform="translate(0 96)"><rect width="332" height="38" rx="9" fill="#0b0b0c" stroke="#232327"/>
+<text x="14" y="24" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fafafa">Section 2 · Access</text>
+<text x="318" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#c5f25b">✓ synced</text></g><g transform="translate(0 144)"><rect width="332" height="38" rx="9" fill="#0b0b0c" stroke="#232327"/>
+<text x="14" y="24" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#fafafa">Section 3 · Experiences</text>
+<text x="318" y="24" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">● saved offline</text></g></g></g>
+<g transform="translate(480 70)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+<text y="0" fill="#a1a1aa">EXPORT SCHEMA</text>
+<text y="34" fill="#fafafa">q12_option_a  <tspan fill="#c5f25b">0/1</tspan></text>
+<text y="60" fill="#fafafa">q12_option_b  <tspan fill="#c5f25b">0/1</tspan></text>
+<text y="86" fill="#fafafa">q13_scale     <tspan fill="#c5f25b">1–5</tspan></text>
+<text y="122" fill="#a1a1aa">name, phone  →  <tspan fill="#fafafa">never exported</tspan></text>
+<text y="158" fill="#a1a1aa">capacity     →  <tspan fill="#fafafa">checked first</tspan></text></g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13"><rect x="20" y="388" width="188" height="32" rx="16" fill="#141416" stroke="#232327"/>
+<circle class="pulse" cx="40" cy="404" r="5" fill="#c5f25b"/><text x="54" y="409" fill="#fafafa">In use · fieldwork</text></g>
+<text x="780" y="409" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#a1a1aa">Next.js · TypeScript · PostgreSQL</text>
+</svg>
