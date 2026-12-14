@@ -1,8 +1,8 @@
 <a href="https://mdshishirhossain.vercel.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Md. Shishir Hossain — full-stack developer. Career line from BSc CSE in 2022 to npiub.edu.bd going live in December 2026." src="assets/hero-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/bento-light.svg">
+  <img alt="Md. Shishir Hossain, full-stack developer in Bangladesh. npiub.edu.bd live since 11 December 2026; 913 automated tests; flagged accessibility issues reduced from 95 to 0; CGPA 3.83." src="assets/bento-dark.svg" width="100%">
 </picture>
 </a>
 
@@ -12,21 +12,9 @@
   <a href="mailto:mdshishirhossain3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0c"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/metrics-light.svg">
-  <img alt="913 automated tests; flagged accessibility issues reduced from 95 to 0; npiub.edu.bd live since December 2026; CGPA 3.83 out of 4.00." src="assets/metrics-dark.svg" width="100%">
-</picture>
-
 I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-work-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/section-work-light.svg">
-  <img alt="Selected work" src="assets/section-work-dark.svg" width="100%">
-</picture>
 
 <a href="projects/npiub-website.md"><img src="assets/npiub-poster.svg" alt="NPI University of Bangladesh website — live at npiub.edu.bd since December 2026" width="100%"></a>
 
@@ -45,45 +33,17 @@ I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh*
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-journey-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/section-journey-light.svg">
-  <img alt="The line so far" src="assets/section-journey-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg">
-  <img alt="Journey: 2022 started BSc CSE; 2026 built UniBus Live and Nirapod; June 2026 began the NPIUB rebuild; 11 December 2026 npiub.edu.bd went live; now open to roles." src="assets/journey-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/career-light.svg">
+  <img alt="Career as a commit graph: init in 2022 with BSc CSE; UniBus Live merged in 2026 after pilot testing; Nirapod merged in 2026 and in use; the NPIUB rebuild started in June 2026 and was released as npiub.edu.bd on 11 December 2026." src="assets/career-dark.svg" width="100%">
 </picture>
 
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg">
-  <img alt="Toolbox" src="assets/section-stack-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Tech stack. Backend: PHP, Laravel, Filament, Livewire, Node.js, Express. Frontend: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Alpine.js. Mobile and real-time: React Native, Socket.IO, Redis. Data: PostgreSQL, MySQL, MariaDB, Prisma. Delivery and quality: Git, GitHub Actions, Vercel, Pest, Playwright." src="assets/stack-dark.svg" width="100%">
-</picture>
-
-<sub>Not every tool was used in every project; each case study lists its own stack.</sub>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-principles-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/section-principles-light.svg">
-  <img alt="How I work" src="assets/section-principles-dark.svg" width="100%">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/principles-light.svg">
-  <img alt="How I work: test what could break; make releases reversible; say what data means; be honest about status." src="assets/principles-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
+  <img alt="Toolbox. Laravel stack: Laravel, PHP, Filament, Livewire. Interfaces: TypeScript, React, Next.js, Tailwind, Alpine.js, React Native. Data, real-time and delivery: PostgreSQL, MySQL, Prisma, Redis, Socket.IO, Node.js, Express, Git, GitHub Actions, Vercel. Testing: Pest, Playwright, axe-core." src="assets/toolbox-dark.svg" width="100%">
 </picture>
 
 <br>

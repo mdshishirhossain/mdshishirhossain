@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 96" width="1280" height="96" role="img" aria-label="Toolbox">
-<defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#c5f25b"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient>
-<style>.w{animation:w 1.2s cubic-bezier(.2,.7,.2,1) both}@keyframes w{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
-<text x="2" y="58" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#c5f25b">03</text>
-<text x="52" y="60" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#f5f5f4">Toolbox</text>
-<text x="1278" y="58" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="1.5" fill="#a1a1aa">USED ACROSS THESE PROJECTS</text>
-<rect x="2" y="84" width="1276" height="2" fill="url(#sg)" style="transform-origin:0 0"/>
-</svg>

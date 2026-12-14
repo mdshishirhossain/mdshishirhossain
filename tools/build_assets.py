@@ -3,10 +3,9 @@
 Edit tools/profile.json, then run:  python3 tools/build_assets.py
 Needs Python 3 and Pillow (pip install pillow).
 """
-import base64, io, json, re
+import base64, io, json, os
 from PIL import Image
 
-import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'assets') + os.sep
 ICONS = json.load(open(os.path.join(HERE, 'icons.json')))
@@ -46,141 +45,6 @@ def icon(key, x, y, size, color=None):
     c = color or '#' + ic['hex']
     s = size / 24
     return f'<path transform="translate({x} {y}) scale({s:.4f})" fill="{c}" d="{ic["path"]}"/>'
-
-
-# ---------------------------------------------------------------- hero
-def hero(dark):
-    t = theme(dark)
-    W, H = 1280, 500
-    route = 'M 840 410 L 930 410 L 980 360 L 1060 360 L 1110 310 L 1110 240 L 1170 180 L 1226 180'
-    phrases = [esc(r) for r in DATA['roles'][:3]]
-    widths = [int(len(r) * 16.9) + 40 for r in DATA['roles'][:3]]
-    kt = [
-        ('0;0.11;0.30;0.333;1', '0;{w};{w};0;0'),
-        ('0;0.333;0.444;0.63;0.666;1', '0;0;{w};{w};0;0'),
-        ('0;0.666;0.777;0.96;1', '0;0;{w};{w};0'),
-    ]
-    role = ''
-    for i, (p, w) in enumerate(zip(phrases, widths)):
-        k, v = kt[i]
-        role += f'''<clipPath id="rc{i}"><rect x="96" y="312" height="50" width="0">
-  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="{k}" values="{v.format(w=w)}"/></rect></clipPath>
-<text clip-path="url(#rc{i})" x="98" y="348" font-family="{MONO}" font-size="28" fill="{t['ink']}">{p}<tspan fill="{t['a1']}" class="blink">▍</tspan></text>'''
-    pts = [(870, 410, 'below'), (1020, 360, 'below'), (1110, 275, 'left'), (1200, 180, 'live')]
-    cl = DATA['career_line'][-4:]
-    pts = pts[4 - len(cl):]
-    stations = [(x, y, c['year'], esc(c['name']), 'live' if c.get('live') else pos) for (x, y, pos), c in zip(pts, cl)]
-    avail = ''
-    if DATA.get('availability'):
-        a = esc(DATA['availability'])
-        aw = int(len(DATA['availability']) * 9.1) + 52
-        avail = f'''<g font-family="{MONO}" font-size="15">
-  <rect x="{W-64-aw}" y="38" width="{aw}" height="38" rx="19" fill="{t['surf']}" fill-opacity="0.85" stroke="{t['line']}"/>
-  <circle class="pulse" cx="{W-64-aw+22}" cy="57" r="5" fill="{t['a1']}"/>
-  <text x="{W-64-aw+36}" y="62" fill="{t['ink']}">{a}</text>
-</g>'''
-    st = ''
-    for x, y, yr, name, pos in stations:
-        if pos == 'live':
-            st += f'''<circle cx="{x}" cy="{y}" r="12" fill="none" stroke="{t['a1']}" stroke-width="2" class="ring"/>
-<circle cx="{x}" cy="{y}" r="9" fill="{t['a1']}"/>
-<text x="{x+4}" y="{y-58}" text-anchor="end" font-family="{MONO}" font-size="14" letter-spacing="1.5" fill="{t['a1']}">● LIVE · {yr}</text>
-<text x="{x+4}" y="{y-30}" text-anchor="end" font-family="{SANS}" font-size="22" font-weight="700" fill="{t['ink']}">{name}</text>'''
-        else:
-            st += f'<circle cx="{x}" cy="{y}" r="8" fill="{t["bg"]}" stroke="{t["ink"]}" stroke-width="3"/>'
-            if pos == 'below':
-                st += f'''<text x="{x}" y="{y+36}" text-anchor="middle" font-family="{MONO}" font-size="13" letter-spacing="1.5" fill="{t['muted']}">{yr}</text>
-<text x="{x}" y="{y+58}" text-anchor="middle" font-family="{SANS}" font-size="17" font-weight="600" fill="{t['ink']}">{name}</text>'''
-            else:
-                st += f'''<text x="{x-22}" y="{y-4}" text-anchor="end" font-family="{MONO}" font-size="13" letter-spacing="1.5" fill="{t['muted']}">{yr}</text>
-<text x="{x-22}" y="{y+18}" text-anchor="end" font-family="{SANS}" font-size="17" font-weight="600" fill="{t['ink']}">{name}</text>'''
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Md. Shishir Hossain — full-stack developer. Career line from BSc CSE in 2022 to npiub.edu.bd going live in December 2026.">
-<defs>
-  <linearGradient id="nameg" x1="0" x2="1"><stop offset="0" stop-color="{t['a1']}"/><stop offset="1" stop-color="{t['a2']}"/></linearGradient>
-  <linearGradient id="lineg" x1="0" x2="1"><stop offset="0" stop-color="{t['a3']}"/><stop offset="0.5" stop-color="{t['a2']}"/><stop offset="1" stop-color="{t['a1']}"/></linearGradient>
-  <radialGradient id="b1"><stop offset="0" stop-color="{t['a1']}" stop-opacity="{t['glow']*0.5}"/><stop offset="1" stop-color="{t['a1']}" stop-opacity="0"/></radialGradient>
-  <radialGradient id="b2"><stop offset="0" stop-color="{t['a3']}" stop-opacity="{t['glow']*0.55}"/><stop offset="1" stop-color="{t['a3']}" stop-opacity="0"/></radialGradient>
-  <radialGradient id="b3"><stop offset="0" stop-color="{t['a2']}" stop-opacity="{t['glow']*0.4}"/><stop offset="1" stop-color="{t['a2']}" stop-opacity="0"/></radialGradient>
-  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="{t['grid']}" fill-opacity="{t['gridop']*1.6}"/></pattern>
-  <radialGradient id="fadeR" cx="0.7" cy="0.45" r="0.75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
-  <mask id="dm"><rect width="{W}" height="{H}" fill="url(#fadeR)"/></mask>
-  <clipPath id="card"><rect width="{W}" height="{H}" rx="24"/></clipPath>
-  <style>
-    .drift1{{animation:d1 18s ease-in-out infinite alternate}} .drift2{{animation:d2 22s ease-in-out infinite alternate}} .drift3{{animation:d3 26s ease-in-out infinite alternate}}
-    @keyframes d1{{to{{transform:translate(120px,40px)}}}} @keyframes d2{{to{{transform:translate(-140px,-30px)}}}} @keyframes d3{{to{{transform:translate(60px,-50px)}}}}
-    .flow{{stroke-dasharray:6 14;animation:f 1.6s linear infinite}} @keyframes f{{to{{stroke-dashoffset:-40}}}}
-    .ring{{transform-box:fill-box;transform-origin:center;animation:r 2s ease-out infinite}} @keyframes r{{0%{{transform:scale(1);opacity:.9}}100%{{transform:scale(2.6);opacity:0}}}}
-    .blink{{animation:b 1s steps(1) infinite}} @keyframes b{{50%{{opacity:0}}}}
-    .pulse{{animation:p 2s ease-in-out infinite}} @keyframes p{{50%{{opacity:.3}}}}
-    .rise{{animation:u .9s cubic-bezier(.2,.7,.2,1) both}} .rise2{{animation:u .9s .15s cubic-bezier(.2,.7,.2,1) both}}
-    @keyframes u{{from{{opacity:0;transform:translateY(18px)}}to{{opacity:1;transform:none}}}}
-    {REDUCED}
-  </style>
-</defs>
-<g clip-path="url(#card)">
-  <rect width="{W}" height="{H}" fill="{t['bg']}"/>
-  <circle class="drift1" cx="1000" cy="120" r="360" fill="url(#b1)"/>
-  <circle class="drift2" cx="250" cy="430" r="380" fill="url(#b2)"/>
-  <circle class="drift3" cx="700" cy="40" r="300" fill="url(#b3)"/>
-  <rect width="{W}" height="{H}" fill="url(#dots)" mask="url(#dm)"/>
-</g>
-<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="24" fill="none" stroke="{t['line']}"/>
-<!-- top bar -->
-<text x="64" y="64" font-family="{MONO}" font-size="16" fill="{t['muted']}"><tspan fill="{t['a1']}">~/</tspan>mdshishirhossain <tspan fill="{t['faint']}">— main</tspan></text>
-{avail}
-<!-- name -->
-<g class="rise">
-  <text x="60" y="190" font-family="{SANS}" font-size="96" font-weight="800" letter-spacing="-4" fill="{t['ink']}">Md. Shishir</text>
-  <text x="60" y="284" font-family="{SANS}" font-size="96" font-weight="800" letter-spacing="-4" fill="url(#nameg)">Hossain<tspan fill="{t['ink']}">.</tspan></text>
-</g>
-<g class="rise2">
-  <text x="64" y="348" font-family="{MONO}" font-size="28" fill="{t['a1']}">›</text>
-  {role}
-</g>
-<text x="64" y="430" font-family="{SANS}" font-size="20" fill="{t['muted']}">A live university website, real-time bus tracking, research fieldwork.</text>
-<!-- career line -->
-<path d="{route}" fill="none" stroke="{t['line']}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="{route}" fill="none" stroke="url(#lineg)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="{route}" fill="none" stroke="{t['bg']}" stroke-opacity="0.55" stroke-width="2" class="flow"/>
-{st}
-<g><circle r="16" fill="{t['a1']}" fill-opacity="0.25"/><circle r="7" fill="{t['ink']}"/>
-<animateMotion dur="7s" repeatCount="indefinite" path="{route}"/></g>
-</svg>'''
-
-
-# ---------------------------------------------------------------- metrics
-def metrics(dark):
-    t = theme(dark)
-    W, H = 1280, 190
-    tiles = [(m['value'], esc(m['label']), esc(m['source'])) for m in DATA['metrics']]
-    tw, gap = 304, 16
-    g = ''
-    for i, (big, lab, src) in enumerate(tiles):
-        x = i * (tw + gap) + 1
-        g += f'''<g class="t" style="animation-delay:{i*0.12:.2f}s">
-<rect x="{x}" y="1" width="{tw-2}" height="{H-2}" rx="20" fill="{t['surf']}" stroke="{t['line']}"/>
-<rect x="{x+24}" y="1" width="56" height="3" rx="1.5" fill="url(#mg)"/>
-<text x="{x+24}" y="86" font-family="{SANS}" font-size="56" font-weight="800" letter-spacing="-2" fill="url(#mg)">{big}</text>
-<text x="{x+24}" y="124" font-family="{SANS}" font-size="20" font-weight="600" fill="{t['ink']}">{lab}</text>
-<text x="{x+24}" y="156" font-family="{MONO}" font-size="14" fill="{t['muted']}">{src}</text></g>'''
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="913 automated tests; flagged accessibility issues reduced from 95 to 0; npiub.edu.bd live since December 2026; CGPA 3.83 out of 4.00.">
-<defs><linearGradient id="mg" x1="0" x2="1"><stop offset="0" stop-color="{t['a1']}"/><stop offset="1" stop-color="{t['a2']}"/></linearGradient>
-<style>.t{{animation:u .8s cubic-bezier(.2,.7,.2,1) both}}@keyframes u{{from{{opacity:0;transform:translateY(14px)}}to{{opacity:1;transform:none}}}}{REDUCED}</style></defs>
-{g}</svg>'''
-
-
-# ---------------------------------------------------------------- section titles
-def section(dark, num, title, kicker):
-    t = theme(dark)
-    W, H = 1280, 96
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{title}">
-<defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="{t['a1']}"/><stop offset="1" stop-color="{t['a2']}" stop-opacity="0"/></linearGradient>
-<style>.w{{animation:w 1.2s cubic-bezier(.2,.7,.2,1) both}}@keyframes w{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}{REDUCED}</style></defs>
-<text x="2" y="58" font-family="{MONO}" font-size="18" fill="{t['a1']}">{num}</text>
-<text x="52" y="60" font-family="{SANS}" font-size="38" font-weight="800" letter-spacing="-1" fill="{t['ink']}">{title}</text>
-<text x="{W-2}" y="58" text-anchor="end" font-family="{MONO}" font-size="16" letter-spacing="1.5" fill="{t['muted']}">{kicker}</text>
-<rect class="w" x="2" y="84" width="{W-4}" height="2" fill="url(#sg)" style="transform-origin:0 0"/>
-</svg>'''
 
 
 # ---------------------------------------------------------------- poster helpers
@@ -359,99 +223,6 @@ def nirapod():
     return s + poster_close(W, H)
 
 
-# ---------------------------------------------------------------- journey
-def journey(dark):
-    t = theme(dark)
-    W, H = 1280, 300
-    st = [(e['when'], e['title'], e['detail'], e.get('highlight', False)) for e in DATA['journey']]
-    if DATA.get('availability'):
-        st.append(('NOW', 'Open to roles', DATA['availability'].replace('Open to ', ''), True))
-    st = [(a, esc(b), esc(c), h) for a, b, c, h in st]
-    x0, x1, y = 150, 1130, 120
-    step = (x1 - x0) / (len(st) - 1)
-    g = ''
-    for i, (yr, a, b, hl) in enumerate(st):
-        x = x0 + i * step
-        last = i == len(st) - 1
-        live = hl
-        d = 0.25 + i * 0.22
-        col = t['a1'] if live else t['ink']
-        g += f'<g class="pop" style="animation-delay:{d:.2f}s">'
-        if live:
-            g += f'<circle cx="{x}" cy="{y}" r="13" fill="none" stroke="{t["a1"]}" stroke-width="2" class="ring"/>'
-            g += f'<circle cx="{x}" cy="{y}" r="11" fill="{t["a1"]}"/>'
-        else:
-            g += f'<circle cx="{x}" cy="{y}" r="10" fill="{t["bg"]}" stroke="{t["ink"]}" stroke-width="4"/>'
-        anchor = 'middle'
-        tx = x
-        g += f'<text x="{tx}" y="{y-34}" text-anchor="{anchor}" font-family="{MONO}" font-size="16" letter-spacing="1.5" fill="{col}">{yr}</text>'
-        g += f'<text x="{tx}" y="{y+52}" text-anchor="{anchor}" font-family="{SANS}" font-size="18" font-weight="700" fill="{t["ink"]}">{a}</text>'
-        g += f'<text x="{tx}" y="{y+80}" text-anchor="{anchor}" font-family="{SANS}" font-size="15" fill="{t["muted"]}">{b}</text></g>'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Journey: 2022 started BSc CSE; 2026 built UniBus Live and Nirapod; June 2026 began the npiub.edu.bd rebuild; 11 December 2026 npiub.edu.bd went live; now open to roles.">
-<defs><linearGradient id="jg" gradientUnits="userSpaceOnUse" x1="150" x2="1130" y1="0" y2="0"><stop offset="0" stop-color="{t['a3']}"/><stop offset="0.5" stop-color="{t['a2']}"/><stop offset="1" stop-color="{t['a1']}"/></linearGradient>
-<style>.draw{{stroke-dasharray:1200;animation:dr 1.6s cubic-bezier(.4,0,.2,1) both}}@keyframes dr{{from{{stroke-dashoffset:1200}}to{{stroke-dashoffset:0}}}}
-.pop{{animation:pp .6s cubic-bezier(.2,.7,.2,1) both}}@keyframes pp{{from{{opacity:0;transform:translateY(10px)}}to{{opacity:1;transform:none}}}}
-.ring{{transform-box:fill-box;transform-origin:center;animation:r 2s ease-out infinite}}@keyframes r{{0%{{transform:scale(1);opacity:.9}}100%{{transform:scale(2.4);opacity:0}}}}
-.flow{{stroke-dasharray:4 14;animation:f 1.6s linear infinite}}@keyframes f{{to{{stroke-dashoffset:-36}}}}{REDUCED}</style></defs>
-<rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="24" fill="{t['surf']}" stroke="{t['line']}"/>
-<path d="M{x0} {y} H{x1}" stroke="{t['line']}" stroke-width="14" stroke-linecap="round"/>
-<path class="draw" d="M{x0} {y} H{x1}" stroke="url(#jg)" stroke-width="6" stroke-linecap="round"/>
-<path class="flow" d="M{x0} {y} H{x1}" stroke="{t['surf']}" stroke-opacity="0.6" stroke-width="2"/>
-<g transform="translate(0 0)">{g}</g>
-<text x="640" text-anchor="middle" y="{H-24}" font-family="{MONO}" font-size="13" letter-spacing="2" fill="{t['faint']}">MONTHS SHOWN ONLY WHERE THEY ARE RECORDED</text>
-</svg>'''
-
-
-# ---------------------------------------------------------------- stack
-def stack(dark):
-    t = theme(dark)
-    W = 1280
-    groups = [(g['group'], [tuple(it) for it in g['items']]) for g in DATA['stack']]
-    dark_icons = {'siNextdotjs', 'siExpress', 'siVercel', 'siSocketdotio', 'siPrisma', 'siMariadb'}
-    colw, gap = 240, 20
-    rowh = 52
-    H = 76 + max(len(items) for _, items in groups) * rowh + 18
-    g = ''
-    for ci, (title, items) in enumerate(groups):
-        x = ci * (colw + gap) + 1
-        g += f'<g class="c" style="animation-delay:{ci*0.1:.1f}s">'
-        g += f'<rect x="{x}" y="1" width="{colw}" height="{H-2}" rx="20" fill="{t["surf"]}" stroke="{t["line"]}"/>'
-        g += f'<text x="{x+22}" y="48" font-family="{MONO}" font-size="14" letter-spacing="2" fill="{t["a1"]}">{title}</text>'
-        for ri, (k, name) in enumerate(items):
-            y = 76 + ri * rowh
-            g += f'<rect x="{x+14}" y="{y}" width="{colw-28}" height="42" rx="12" fill="{t["surf2"]}"/>'
-            if k:
-                col = t['ink'] if k in dark_icons else None
-                g += icon(k, x + 28, y + 10, 22, col)
-            else:
-                g += f'<rect x="{x+29}" y="{y+11}" width="20" height="20" rx="6" fill="none" stroke="{t["a2"]}" stroke-width="2"/><path d="M{x+34} {y+21} l3 3 l6 -7" fill="none" stroke="{t["a2"]}" stroke-width="2"/>'
-            g += f'<text x="{x+62}" y="{y+27}" font-family="{SANS}" font-size="17" font-weight="600" fill="{t["ink"]}">{name}</text>'
-        g += '</g>'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Tech stack. Backend: PHP, Laravel, Filament, Livewire, Node.js, Express. Frontend: TypeScript, JavaScript, React, Next.js, Tailwind CSS, Alpine.js. Mobile and real-time: React Native, Socket.IO, Redis. Data: PostgreSQL, MySQL, MariaDB, Prisma. Delivery and quality: Git, GitHub Actions, Vercel, Pest, Playwright.">
-<defs><style>.c{{animation:u .7s cubic-bezier(.2,.7,.2,1) both}}@keyframes u{{from{{opacity:0;transform:translateY(12px)}}to{{opacity:1;transform:none}}}}{REDUCED}</style></defs>
-{g}</svg>'''
-
-
-def principles(dark):
-    t = theme(dark)
-    W, H = 1280, 270
-    items = [(f'{i+1:02d}', p['title'], p['lines']) for i, p in enumerate(DATA['principles'])]
-    cw, gap = 305, 20
-    g = ''
-    for i, (n, h, lines) in enumerate(items):
-        x = i * (cw + gap) + 1
-        g += f'<g class="c" style="animation-delay:{i*0.1:.1f}s"><rect x="{x}" y="1" width="{cw-2}" height="{H-2}" rx="20" fill="{t["surf"]}" stroke="{t["line"]}"/>'
-        g += f'<text x="{x+26}" y="74" font-family="{SANS}" font-size="44" font-weight="800" fill="url(#pg)">{n}</text>'
-        g += f'<text x="{x+26}" y="134" font-family="{SANS}" font-size="21" font-weight="700" fill="{t["ink"]}">{h}</text>'
-        for j, l in enumerate(lines):
-            g += f'<text x="{x+26}" y="{176+j*28}" font-family="{SANS}" font-size="17" fill="{t["muted"]}">{l}</text>'
-        g += '</g>'
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="How I work: test what could break; keep production reversible; say what data means; be honest about status.">
-<defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="{t['a1']}"/><stop offset="1" stop-color="{t['a2']}"/></linearGradient>
-<style>.c{{animation:u .7s cubic-bezier(.2,.7,.2,1) both}}@keyframes u{{from{{opacity:0;transform:translateY(12px)}}to{{opacity:1;transform:none}}}}{REDUCED}</style></defs>
-{g}</svg>'''
-
-
 # ---------------------------------------------------------------- footer
 def footer(dark):
     t = theme(dark)
@@ -473,22 +244,26 @@ def footer(dark):
 </svg>'''
 
 
+import sys
+import v3_sections as v3
+v3.setup(sys.modules[__name__])
+
+
+def IMG(name):
+    return os.path.join(HERE, 'images', name)
+
+
 files = {
     'npiub-poster.svg': npiub(), 'unibus-poster.svg': unibus(), 'nirapod-poster.svg': nirapod(),
 }
 for dark, sfx in ((True, 'dark'), (False, 'light')):
-    files[f'hero-{sfx}.svg'] = hero(dark)
-    files[f'metrics-{sfx}.svg'] = metrics(dark)
-    files[f'journey-{sfx}.svg'] = journey(dark)
-    files[f'stack-{sfx}.svg'] = stack(dark)
+    files[f'bento-{sfx}.svg'] = v3.bento(dark)
+    files[f'career-{sfx}.svg'] = v3.career(dark)
+    files[f'toolbox-{sfx}.svg'] = v3.orbit(dark)
     files[f'footer-{sfx}.svg'] = footer(dark)
-    files[f'principles-{sfx}.svg'] = principles(dark)
-    for slug, num, title, kick in (('work', '01', 'Selected work', 'REAL USERS · REAL CONSTRAINTS'),
-                                    ('journey', '02', 'The line so far', 'MILESTONES'),
-                                    ('stack', '03', 'Toolbox', 'USED ACROSS THESE PROJECTS'),
-                                    ('principles', '04', 'How I work', 'FOUR RULES I KEEP')):
-        files[f'section-{slug}-{sfx}.svg'] = section(dark, num, title, kick)
-ENTRANCE = re.compile(r' class="(rise|rise2|t|pop|c|w|draw)"')
+for old in os.listdir(OUT):
+    if old.endswith('.svg') and old not in files:
+        os.remove(os.path.join(OUT, old))
 for n, c in files.items():
-    open(OUT + n, 'w', encoding='utf-8').write(ENTRANCE.sub('', c))
+    open(OUT + n, 'w', encoding='utf-8').write(c)
 print(len(files), 'files')
