@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 760" width="640" height="760" role="img" aria-label="Nirapod — Bangla-first research survey platform with consent and offline recovery">
+<defs>
+  <radialGradient id="pg" cx="0.85" cy="0" r="0.9"><stop offset="0" stop-color="#fb7185" stop-opacity="0.38"/><stop offset="1" stop-color="#fb7185" stop-opacity="0"/></radialGradient>
+  <radialGradient id="pg2" cx="0" cy="1" r="0.8"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.22"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+  <pattern id="pgrid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+  <clipPath id="pc"><rect width="640" height="760" rx="28"/></clipPath>
+  <style>
+    .pulse{animation:p 2s ease-in-out infinite}@keyframes p{50%{opacity:.3}}
+    .flow{stroke-dasharray:4 12;animation:f 1.4s linear infinite}@keyframes f{to{stroke-dashoffset:-32}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:r 2.2s ease-out infinite}@keyframes r{0%{transform:scale(1);opacity:.8}100%{transform:scale(3);opacity:0}}
+    .float{animation:fl 6s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-10px)}}
+    .on{animation:on 6s steps(1) infinite}.off{animation:off 6s steps(1) infinite}@keyframes on{0%,49%{opacity:0}50%,100%{opacity:1}}@keyframes off{0%,49%{opacity:1}50%,100%{opacity:0}}.bar{animation:bar 6s ease-in-out infinite}@keyframes bar{0%{width:150px}50%,100%{width:236px}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+</defs>
+<g clip-path="url(#pc)"><rect width="640" height="760" fill="#07080b"/><rect width="640" height="760" fill="url(#pgrid)"/>
+<rect width="640" height="760" fill="url(#pg)"/><rect width="640" height="760" fill="url(#pg2)"/>
+<text x="44" y="70" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="3" fill="#fb7185">03 · RESEARCH FIELDWORK</text>
+<text x="42" y="128" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-2" fill="#fafafa">Nirapod</text>
+<!-- phone -->
+<g class="float"><g transform="translate(44 166)">
+  <rect x="-1" y="-1" width="318" height="418" rx="36" fill="none" stroke="#fb7185" stroke-opacity="0.35"/>
+  <rect width="316" height="416" rx="35" fill="#111318"/>
+  <text x="22" y="50" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="2" fill="#a1a1aa">SECTION 4 / 4</text>
+  <g class="off"><text x="294" y="50" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#fbbf24">no signal</text></g>
+  <g class="on"><text x="294" y="50" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#fb7185">online</text></g>
+  <rect x="22" y="66" width="272" height="8" rx="4" fill="#27272a"/>
+  <rect class="bar" x="22" y="66" width="236" height="8" rx="4" fill="#fb7185"/>
+  <text x="22" y="118" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fafafa">Progress is saved</text>
+  <text x="22" y="146" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#fafafa">on the device.</text>
+  <g transform="translate(0 0)"><rect x="20" y="190" width="276" height="46" rx="12" fill="#07080b" stroke="#ffffff" stroke-opacity="0.08"/><text x="38" y="219" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#fafafa">Consent recorded</text><text x="280" y="219" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#fb7185">✓</text><rect x="20" y="248" width="276" height="46" rx="12" fill="#07080b" stroke="#ffffff" stroke-opacity="0.08"/><text x="38" y="277" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#fafafa">Background</text><text x="280" y="277" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#fb7185">✓</text><rect x="20" y="306" width="276" height="46" rx="12" fill="#07080b" stroke="#ffffff" stroke-opacity="0.08"/><text x="38" y="335" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#fafafa">Access</text><text x="280" y="335" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#fb7185">✓</text><rect x="20" y="364" width="276" height="46" rx="12" fill="#07080b" stroke="#ffffff" stroke-opacity="0.08"/><text x="38" y="393" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#fafafa">Experiences</text><text class="off" x="280" y="393" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#fbbf24">● offline</text><text class="on" x="280" y="393" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#fb7185">✓ synced</text></g>
+</g></g>
+<!-- export -->
+<g transform="translate(380 214)" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">
+  <text y="0" font-size="13" letter-spacing="2" fill="#a1a1aa">EXPORT</text>
+  <text y="38" font-size="16" fill="#fafafa">q12_a <tspan fill="#fb7185">0/1</tspan></text>
+  <text y="66" font-size="16" fill="#fafafa">q12_b <tspan fill="#fb7185">0/1</tspan></text>
+  <text y="94" font-size="16" fill="#fafafa">q13   <tspan fill="#fb7185">1–5</tspan></text>
+  <line x1="0" y1="118" x2="200" y2="118" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text y="150" font-size="16" fill="#71717a"><tspan text-decoration="line-through">name</tspan></text>
+  <text y="178" font-size="16" fill="#71717a"><tspan text-decoration="line-through">phone</tspan></text>
+  <text y="212" font-size="14" fill="#fb7185">never exported</text>
+  <text y="276" font-size="13" letter-spacing="2" fill="#a1a1aa">CONSENT</text>
+  <text y="304" font-size="16" fill="#fafafa">checked first</text>
+</g>
+<rect x="44" y="610" width="286" height="40" rx="20" fill="#fb7185" fill-opacity="0.12" stroke="#fb7185" stroke-opacity="0.5"/>
+<circle class="pulse" cx="66" cy="630" r="6" fill="#fb7185"/>
+<text x="82" y="636" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="600" fill="#fb7185">In use · research study</text>
+<rect x="44" y="670" width="87" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="56" y="692.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e4e4e7">Next.js</text><rect x="141" y="670" width="114" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="153" y="692.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e4e4e7">TypeScript</text><rect x="265" y="670" width="78" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="277" y="692.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e4e4e7">Prisma</text><rect x="353" y="670" width="114" height="34" rx="17.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/><text x="365" y="692.4" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" fill="#e4e4e7">PostgreSQL</text></g><rect x="0.5" y="0.5" width="639" height="759" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.09"/></svg>
