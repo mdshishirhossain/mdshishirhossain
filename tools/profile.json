@@ -7,25 +7,6 @@
     "Builds real-time systems."
   ],
   "tagline": "A live university website, real-time bus tracking, research fieldwork.",
-  "career_line": [
-    {
-      "year": "2022",
-      "name": "BSc CSE begins"
-    },
-    {
-      "year": "2026",
-      "name": "UniBus Live"
-    },
-    {
-      "year": "2026",
-      "name": "Nirapod"
-    },
-    {
-      "year": "DEC 2026",
-      "name": "npiub.edu.bd",
-      "live": true
-    }
-  ],
   "metrics": [
     {
       "value": "913",
@@ -48,34 +29,6 @@
       "source": "BSc CSE · NPIUB"
     }
   ],
-  "journey": [
-    {
-      "when": "2022",
-      "title": "Started BSc CSE",
-      "detail": "at NPIUB"
-    },
-    {
-      "when": "2026",
-      "title": "Built UniBus Live",
-      "detail": "final-year project"
-    },
-    {
-      "when": "2026",
-      "title": "Built Nirapod",
-      "detail": "research platform"
-    },
-    {
-      "when": "JUN 2026",
-      "title": "Began NPIUB rebuild",
-      "detail": "Laravel + Filament"
-    },
-    {
-      "when": "11 DEC 2026",
-      "title": "npiub.edu.bd live",
-      "detail": "after a review copy",
-      "highlight": true
-    }
-  ],
   "projects": {
     "npiub": {
       "status": "LIVE · npiub.edu.bd"
@@ -87,129 +40,6 @@
       "status": "In use · research study"
     }
   },
-  "stack": [
-    {
-      "group": "BACKEND",
-      "items": [
-        [
-          "siPhp",
-          "PHP"
-        ],
-        [
-          "siLaravel",
-          "Laravel"
-        ],
-        [
-          "siFilament",
-          "Filament"
-        ],
-        [
-          "siLivewire",
-          "Livewire"
-        ],
-        [
-          "siNodedotjs",
-          "Node.js"
-        ],
-        [
-          "siExpress",
-          "Express"
-        ]
-      ]
-    },
-    {
-      "group": "FRONTEND",
-      "items": [
-        [
-          "siTypescript",
-          "TypeScript"
-        ],
-        [
-          "siJavascript",
-          "JavaScript"
-        ],
-        [
-          "siReact",
-          "React"
-        ],
-        [
-          "siNextdotjs",
-          "Next.js"
-        ],
-        [
-          "siTailwindcss",
-          "Tailwind CSS"
-        ],
-        [
-          "siAlpinedotjs",
-          "Alpine.js"
-        ]
-      ]
-    },
-    {
-      "group": "MOBILE · REAL-TIME",
-      "items": [
-        [
-          "siReact",
-          "React Native"
-        ],
-        [
-          "siSocketdotio",
-          "Socket.IO"
-        ],
-        [
-          "siRedis",
-          "Redis"
-        ]
-      ]
-    },
-    {
-      "group": "DATA",
-      "items": [
-        [
-          "siPostgresql",
-          "PostgreSQL"
-        ],
-        [
-          "siMysql",
-          "MySQL"
-        ],
-        [
-          "siMariadb",
-          "MariaDB"
-        ],
-        [
-          "siPrisma",
-          "Prisma"
-        ]
-      ]
-    },
-    {
-      "group": "DELIVERY · QUALITY",
-      "items": [
-        [
-          "siGit",
-          "Git"
-        ],
-        [
-          "siGithubactions",
-          "GitHub Actions"
-        ],
-        [
-          "siVercel",
-          "Vercel"
-        ],
-        [
-          null,
-          "Pest"
-        ],
-        [
-          null,
-          "Playwright"
-        ]
-      ]
-    }
-  ],
   "principles": [
     {
       "title": "Test what could break",
