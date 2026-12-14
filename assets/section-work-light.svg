@@ -4,5 +4,5 @@
 <text x="2" y="58" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#4d7c0f">01</text>
 <text x="52" y="60" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#111113">Selected work</text>
 <text x="1278" y="58" text-anchor="end" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" letter-spacing="1.5" fill="#57534e">REAL USERS · REAL CONSTRAINTS</text>
-<rect class="w" x="2" y="84" width="1276" height="2" fill="url(#sg)" style="transform-origin:0 0"/>
+<rect x="2" y="84" width="1276" height="2" fill="url(#sg)" style="transform-origin:0 0"/>
 </svg>

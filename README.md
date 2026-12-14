@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a href="https://mdshishirhossain.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mdshishirhossain.vercel.app-c5f25b?style=for-the-badge&labelColor=0b0b0c"></a>
+  <a href="https://mdshishirhossain.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-c5f25b?style=for-the-badge&labelColor=0b0b0c"></a>
   <a href="https://www.linkedin.com/in/md-shishir-hossain-8a7260196/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b0b0c"></a>
   <a href="mailto:mdshishirhossain3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0c"></a>
   <a href="https://npiub.edu.bd/"><img alt="Live project" src="https://img.shields.io/badge/Live-npiub.edu.bd-818cf8?style=for-the-badge&labelColor=0b0b0c"></a>
@@ -101,8 +101,10 @@ I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh*
 <summary><b>About these projects and repositories</b></summary>
 <br>
 
+<sub>Statuses last reviewed in December 2026.</sub>
+
 - **NPI University website:** live at [npiub.edu.bd](https://npiub.edu.bd/) since 11 December 2026, after review on a separate copy of the site.
-- **UniBus Live:** final-year project. Android builds were pilot-tested; the hosted backend is now offline, so no live demo is claimed.
+- **UniBus Live:** final-year project. Android builds were pilot-tested; the earlier hosted backend is offline, so no live demo is claimed.
 - **Nirapod:** in use for a university research study. Participant data is private, so it is not a public demo.
 
 The code for these projects is in private repositories, because it belongs to a university or a research study. The case studies explain the design decisions and the evidence behind them, without operational details. Many public repositories on this account are earlier course and practice work.

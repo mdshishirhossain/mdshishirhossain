@@ -32,23 +32,23 @@
 <!-- top bar -->
 <text x="64" y="64" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#57534e"><tspan fill="#4d7c0f">~/</tspan>mdshishirhossain <tspan fill="#a8a29e">— main</tspan></text>
 <g font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">
-  <rect x="936" y="38" width="280" height="38" rx="19" fill="#ffffff" fill-opacity="0.85" stroke="#e7e5e4"/>
-  <circle class="pulse" cx="958" cy="57" r="5" fill="#4d7c0f"/>
-  <text x="972" y="62" fill="#111113">Open to full-time &amp; freelance</text>
+  <rect x="901" y="38" width="315" height="38" rx="19" fill="#ffffff" fill-opacity="0.85" stroke="#e7e5e4"/>
+  <circle class="pulse" cx="923" cy="57" r="5" fill="#4d7c0f"/>
+  <text x="937" y="62" fill="#111113">Open to full-time &amp; freelance</text>
 </g>
 <!-- name -->
-<g class="rise">
+<g>
   <text x="60" y="190" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-4" fill="#111113">Md. Shishir</text>
   <text x="60" y="284" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-4" fill="url(#nameg)">Hossain<tspan fill="#111113">.</tspan></text>
 </g>
-<g class="rise2">
+<g>
   <text x="64" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#4d7c0f">›</text>
   <clipPath id="rc0"><rect x="96" y="312" height="50" width="0">
-  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.11;0.30;0.333;1" values="0;470;470;0;0"/></rect></clipPath>
+  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.11;0.30;0.333;1" values="0;394;394;0;0"/></rect></clipPath>
 <text clip-path="url(#rc0)" x="98" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#111113">Full-stack developer.<tspan fill="#4d7c0f" class="blink">▍</tspan></text><clipPath id="rc1"><rect x="96" y="312" height="50" width="0">
-  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.333;0.444;0.63;0.666;1" values="0;0;560;560;0;0"/></rect></clipPath>
+  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.333;0.444;0.63;0.666;1" values="0;0;513;513;0;0"/></rect></clipPath>
 <text clip-path="url(#rc1)" x="98" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#111113">Laravel &amp; Filament engineer.<tspan fill="#4d7c0f" class="blink">▍</tspan></text><clipPath id="rc2"><rect x="96" y="312" height="50" width="0">
-  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.666;0.777;0.96;1" values="0;0;470;470;0"/></rect></clipPath>
+  <animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.666;0.777;0.96;1" values="0;0;462;462;0"/></rect></clipPath>
 <text clip-path="url(#rc2)" x="98" y="348" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="28" fill="#111113">Builds real-time systems.<tspan fill="#4d7c0f" class="blink">▍</tspan></text>
 </g>
 <text x="64" y="430" font-family="'Inter', ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#57534e">A live university website, real-time bus tracking, research fieldwork.</text>
