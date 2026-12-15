@@ -16,6 +16,8 @@ I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh*
 
 ### Interactive projects
 
+[**Wavebench · River Sessions ↗**](https://mdshishirhossain.vercel.app/wavebench)
+
 [QueueLab ↗](https://mdshishirhossain.vercel.app/queuelab) · [InkPair ↗](https://mdshishirhossain.vercel.app/inkpair) · [RouteProof ↗](https://mdshishirhossain.vercel.app/routeproof.html) · [RoomSlot ↗](https://mdshishirhossain.vercel.app/roomslot.html)
 
 <picture>
