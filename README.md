@@ -12,11 +12,11 @@
   <a href="mailto:mdshishirhossain3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0c"></a>
 </p>
 
-I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I work across **Laravel**, **Node.js**, **Next.js** and **React Native**, and I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
+I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I work across **Laravel**, **TypeScript**, **Node.js**, **Next.js** and **React Native**, and I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
 
 ### Interactive projects
 
-[RouteProof ↗](https://mdshishirhossain.vercel.app/routeproof.html) · [RoomSlot ↗](https://mdshishirhossain.vercel.app/roomslot.html)
+[QueueLab ↗](https://mdshishirhossain.vercel.app/queuelab) · [InkPair ↗](https://mdshishirhossain.vercel.app/inkpair) · [RouteProof ↗](https://mdshishirhossain.vercel.app/routeproof.html) · [RoomSlot ↗](https://mdshishirhossain.vercel.app/roomslot.html)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg">
