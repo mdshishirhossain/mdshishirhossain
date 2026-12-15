@@ -12,7 +12,18 @@
   <a href="mailto:mdshishirhossain3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0c"></a>
 </p>
 
-I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I work across **Laravel**, **Node.js**, **Next.js** and **React Native**, and I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
+I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I built the Laravel application behind [npiub.edu.bd](https://npiub.edu.bd/). My work spans university publishing, campus transport and Bangla-language research tools. Two questions keep coming up in these projects. What happens to an old link after a migration? What happens when a client sends the same request twice?
+
+## Public projects
+
+| Project | Engineering problem | Stack |
+| --- | --- | --- |
+| [RouteProof](labs/routeproof) | Trace redirect chains, loops and missing pages before a website migration. Export a JSON or HTML report. | TypeScript · Node.js 24 · node:test |
+| [RoomSlot](labs/roomslot) | Prevent double bookings and return the original reservation when a client retries. | Python · FastAPI · Pydantic · SQLite |
+
+[Inspect the redirect tests](labs/routeproof/audit.test.mts) · [Inspect the concurrency tests](labs/roomslot/test_app.py)
+
+## University and research work
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg">
