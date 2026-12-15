@@ -1,0 +1,11 @@
+{
+  "pages": ["/programmes", "/apply"],
+  "redirects": [
+    ["/admissions", "/apply"],
+    ["/courses", "/degrees"],
+    ["/degrees", "/programmes"],
+    ["/calendar", "/events"],
+    ["/news", "/blog"],
+    ["/blog", "/news"]
+  ]
+}
