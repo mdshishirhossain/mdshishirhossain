@@ -14,6 +14,10 @@
 
 I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I work across **Laravel**, **Node.js**, **Next.js** and **React Native**, and I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
 
+### Interactive projects
+
+[RouteProof ↗](https://mdshishirhossain.vercel.app/routeproof.html) · [RoomSlot ↗](https://mdshishirhossain.vercel.app/roomslot.html)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/specs-light.svg">
