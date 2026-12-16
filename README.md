@@ -14,6 +14,13 @@
 
 I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I work across **Laravel**, **TypeScript**, **Node.js**, **Next.js** and **React Native**, and I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
 
+### Product demos
+
+- [**Tallywave · Personal banking ↗**](https://tallywave-shishir.vercel.app/) — Send a simulated transfer, inspect the ledger and see how a daily limit changes what you can spend.
+- [**Haulpoint · Logistics ↗**](https://haulpoint-shishir.vercel.app/) — Dispatch a parcel in Dhaka, follow each handoff and share its tracking page with a recipient.
+- [**DwellAtlas · Real estate ↗**](https://dwellatlas-shishir.vercel.app/) — Compare sample homes on a map, request a viewing and confirm it from the agent desk.
+- [**Roamfold · Travel ↗**](https://roamfold-shishir.vercel.app/) — Plan a multi-day trip, invite friends to edit the itinerary and settle shared expenses.
+
 ### Engineering projects
 
 [**ArchFlow · System design simulator ↗**](https://archflow-shishir.vercel.app/) · [**ChronoCode · Collaborative editor ↗**](https://chronocode-shishir.vercel.app/)
