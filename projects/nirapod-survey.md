@@ -17,6 +17,12 @@ I developed the Bangla participant questionnaire, offline-aware recovery, superv
 
 Researchers need to count how many people selected each option in a multi-select question. The export gives each option a binary column. Its headers and codebook come from the same questionnaire definition, so adding an option changes both outputs together. An automated structural test checks the headers for contact identifiers. This covers the export fields themselves. Free-text answers still need appropriate handling during analysis.
 
+## What a survey row can prove
+
+For a fictional question with Lighting, Water and Access, selecting only Water yields a row of 0, 1, 0. A skipped question needs its own missing-value convention if analysts must distinguish it from an explicit empty selection. That distinction should be agreed with researchers before analysis.
+
+[View the portfolio case study](https://mdshishirhossain.vercel.app/work/nirapod#try)
+
 ## Executive overview
 
 Nirapod supports a university research study on women's experiences accessing washrooms outside the home. This application is the **research survey and fieldwork system**—not the future washroom-finder app described in the study's wider motivation.

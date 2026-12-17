@@ -14,6 +14,14 @@
 
 I’m a **full-stack developer** in Bangladesh. I work with Laravel, TypeScript, Next.js and React Native. I built the Laravel application behind [npiub.edu.bd](https://npiub.edu.bd/) and graduated in Computer Science and Engineering from NPI University of Bangladesh.
 
+[View CV](https://mdshishirhossain.vercel.app/cv) · [Try the delivery demo](https://mdshishirhossain.github.io/interactive-demo-engine/#v1.parcel.Courier.step0.step1) · [Inspect the tests](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/test.js)
+
+### Open source
+
+I maintain [Interactive Demo Engine](https://github.com/mdshishirhossain/interactive-demo-engine), a JavaScript SDK with TypeScript declarations. A demo can reach every screen and still trap a visitor in a loop. The [workflow audit](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/sdk/index.js) searches forward from the start and backward from possible endings to find these traps.
+
+[View the example](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/audit-example.json) · [Reproduce the benchmark](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/benchmark.js) · [CI runs](https://github.com/mdshishirhossain/interactive-demo-engine/actions)
+
 ### Selected work
 
 | Project | Engineering question | Evidence |
@@ -57,7 +65,7 @@ I’m a **full-stack developer** in Bangladesh. I work with Laravel, TypeScript,
 | Project | Try this | What to inspect |
 | --- | --- | --- |
 | [FlowForge](https://flowforge-shishir.vercel.app/) | Open order BD-1002 to see why the courier payment came up ৳200 short. | Local CSV matching, duplicate IDs and review exports. |
-| [Demo Engine](https://demo-engine-shishir.vercel.app/#v1.parcel.Courier.step0.step1) | Finish a parcel delivery from the courier’s perspective. | [Open-source SDK and tests](https://github.com/mdshishirhossain/interactive-demo-engine) for roles, undo and replay. |
+| [Demo Engine](https://mdshishirhossain.github.io/interactive-demo-engine/#v1.parcel.Courier.step0.step1) | Finish a parcel delivery from the courier’s perspective. | [Open-source SDK and tests](https://github.com/mdshishirhossain/interactive-demo-engine) for roles, undo and replay. |
 | [Tracefold](https://tracefold-lab.vercel.app/) | Compare two recordings to investigate a slower storefront. | Network timing analysis in a browser worker. |
 
 <details>

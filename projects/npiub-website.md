@@ -21,6 +21,12 @@ As the website developer, I built staff publishing workflows in Laravel and Fila
 
 The importer can process selected record types or produce a reconciliation report. Its test fixture builds a temporary legacy-shaped database with Bangla text, departments shared across records, and an empty research table. One test runs the importer twice and checks for duplicates. Running the same import twice models a realistic staging retry and tests a risk that a successful first import would miss.
 
+## Why a second import matters
+
+A source notice with ID 42 changes its Bangla title after staging. A title-based key could create a second notice. In the simplified example, both versions keep ID 42. A useful check compares the row count and the revised text. Equal counts alone would miss an ignored edit.
+
+[View the portfolio case study](https://mdshishirhossain.vercel.app/work/npiub-website#try)
+
 ## Executive overview
 
 A university website is a long-lived institutional record, not simply a set of landing pages. It has to present courses, departments and people accurately; allow staff to publish notices and events; and preserve legacy material during upgrades.

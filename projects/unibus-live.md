@@ -17,6 +17,12 @@ I worked on application development across mobile, web and API workflows for our
 
 Two position reports can disagree even when both devices are working. The tracking service records which feed supplied the selected position and why it was chosen. Arrival estimates use the ordered stops and available speed observations. This separates the question “where was the bus last seen?” from the question “how confidently can we estimate arrival at this stop?” A location marker alone answers only the first question.
 
+## When a delayed report arrives
+
+Suppose a tracker observed a bus 35 seconds ago and a delayed phone update arrives now with a 90-second-old observation. A last-arrival rule moves the marker backward in time. The interactive example prefers observation time. This simplified rule assumes comparable clocks. The full project also distinguishes feeds and tracks the reason for a selection.
+
+[View the portfolio case study](https://mdshishirhossain.vercel.app/work/unibus-live#try)
+
 ## Executive overview
 
 A conventional bus schedule describes the *plan*; it does not answer the question a waiting passenger actually has: **Where is my bus, which trip is active, and how reliable is the arrival estimate?**
