@@ -12,32 +12,15 @@
   <a href="mailto:mdshishirhossain3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-5eead4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b0b0c"></a>
 </p>
 
-I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh**. I work across **Laravel**, **TypeScript**, **Node.js**, **Next.js** and **React Native**, and I built the Laravel application that has served [npiub.edu.bd](https://npiub.edu.bd/) since **11 December 2026**. I care about what happens after the code is written: tests, data that survives a migration, and releases that can be rolled back.
+I’m a **full-stack developer** in Bangladesh. I work with Laravel, TypeScript, Next.js and React Native. I built the Laravel application behind [npiub.edu.bd](https://npiub.edu.bd/) and graduated in Computer Science and Engineering from NPI University of Bangladesh.
 
-### Open-source developer tools
+### Selected work
 
-[**Demo Engine ↗**](https://mdshishirhossain.github.io/interactive-demo-engine/) — Build a product walkthrough with a JavaScript SDK, React hook and CLI. [Take over a delivery in progress](https://demo-engine-shishir.vercel.app/#v1.parcel.Courier.step0.step1) and share your own version.
-
-### Product demos
-
-- [**Tallywave · Personal banking ↗**](https://tallywave-shishir.vercel.app/) — Send a simulated transfer, inspect the ledger and see how a daily limit changes what you can spend.
-- [**Haulpoint · Logistics ↗**](https://haulpoint-shishir.vercel.app/) — Dispatch a parcel in Dhaka, follow each handoff and share its tracking page with a recipient.
-- [**DwellAtlas · Real estate ↗**](https://dwellatlas-shishir.vercel.app/) — Compare sample homes on a map, request a viewing and confirm it from the agent desk.
-- [**Roamfold · Travel ↗**](https://roamfold-shishir.vercel.app/) — Plan a multi-day trip, invite friends to edit the itinerary and settle shared expenses.
-
-### Engineering projects
-
-[**ArchFlow · System design simulator ↗**](https://archflow-shishir.vercel.app/) · [**ChronoCode · Collaborative editor ↗**](https://chronocode-shishir.vercel.app/)
-
-[**BranchDB · SQLite schema review ↗**](https://branchdb-shishir.vercel.app/) · [**FlowForge · Workflow replay ↗**](https://flowforge-shishir.vercel.app/)
-
-### Interactive projects
-
-[**Tracefold · Network Performance Lab ↗**](https://tracefold-lab.vercel.app/)
-
-[**Orbitloom · Light Sculptures ↗**](https://orbitloom-studio.vercel.app/) · [**Jonaki · জোনাকি ↗**](https://jonaki-post.vercel.app/)
-
-[QueueLab ↗](https://mdshishirhossain.vercel.app/queuelab) · [InkPair ↗](https://mdshishirhossain.vercel.app/inkpair) · [RouteProof ↗](https://mdshishirhossain.vercel.app/routeproof.html) · [RoomSlot ↗](https://mdshishirhossain.vercel.app/roomslot.html)
+| Project | Engineering question | Evidence |
+| --- | --- | --- |
+| [NPI University website](projects/npiub-website.md) | How do you migrate years of university content without losing records? | Repeatable imports, reconciliation reports and a staged release. [Live website](https://npiub.edu.bd/) |
+| [Nirapod](projects/nirapod-survey.md) | How does a participant finish a survey after losing connectivity? | Local recovery, retry handling and supervised exports. Private fieldwork system. |
+| [UniBus Live](projects/unibus-live.md) | Which location should passengers see if two GPS feeds disagree? | Trip state and location source tracking. Android pilot for our final-year project. |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg">
@@ -68,6 +51,32 @@ I'm a full-stack developer and a CSE graduate of **NPI University of Bangladesh*
 </p>
 
 <br>
+
+### Try my work
+
+| Project | Try this | What to inspect |
+| --- | --- | --- |
+| [FlowForge](https://flowforge-shishir.vercel.app/) | Open order BD-1002 to see why the courier payment came up ৳200 short. | Local CSV matching, duplicate IDs and review exports. |
+| [Demo Engine](https://demo-engine-shishir.vercel.app/#v1.parcel.Courier.step0.step1) | Finish a parcel delivery from the courier’s perspective. | [Open-source SDK and tests](https://github.com/mdshishirhossain/interactive-demo-engine) for roles, undo and replay. |
+| [Tracefold](https://tracefold-lab.vercel.app/) | Compare two recordings to investigate a slower storefront. | Network timing analysis in a browser worker. |
+
+<details>
+<summary>More interactive tools and experiments</summary>
+
+- [Tallywave](https://tallywave-shishir.vercel.app/) compares a purchase before and after payday.
+- [Haulpoint](https://haulpoint-shishir.vercel.app/) simulates dispatching a parcel against a deadline.
+- [DwellAtlas](https://dwellatlas-shishir.vercel.app/) compares rent, fares and commuting time.
+- [Roamfold](https://roamfold-shishir.vercel.app/) splits trip expenses and calculates repayments.
+- [ArchFlow](https://archflow-shishir.vercel.app/) replays a ticket rush and estimates how long a queue takes to clear.
+- [ChronoCode](https://chronocode-shishir.vercel.app/) turns an editable event poster into PNG, SVG or HTML.
+- [BranchDB](https://branchdb-shishir.vercel.app/) checks sale prices against unit costs.
+- [FlowForge Lab](https://flowforge-shishir.vercel.app/?lab=1) checks shipping lists and includes a workflow builder.
+
+[**Orbitloom · Light Sculptures ↗**](https://orbitloom-studio.vercel.app/) · [**Jonaki · জোনাকি ↗**](https://jonaki-post.vercel.app/)
+
+[QueueLab ↗](https://mdshishirhossain.vercel.app/queuelab) · [InkPair ↗](https://mdshishirhossain.vercel.app/inkpair) · [RouteProof ↗](https://mdshishirhossain.vercel.app/routeproof.html) · [RoomSlot ↗](https://mdshishirhossain.vercel.app/roomslot.html)
+
+</details>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/releases-dark.svg">
