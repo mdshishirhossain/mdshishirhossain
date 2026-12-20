@@ -16,6 +16,10 @@ I’m a **full-stack developer** in Bangladesh. I work with Laravel, TypeScript,
 
 [View CV](https://mdshishirhossain.vercel.app/cv) · [Try the delivery demo](https://mdshishirhossain.github.io/interactive-demo-engine/#v1.parcel.Courier.step0.step1) · [Inspect the tests](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/test.js)
 
+### [RelayOps · Simulation Lab](https://relayops-vert.vercel.app/simulation)
+
+What if a customer books the moment a callback is due? Replay 30 days in seconds, compare two dispatch policies and export a report across 50 simulated cases. Built by HopeHubTech and [Md. Shishir Hossain](https://mdshishirhossain.vercel.app/).
+
 ### Open source
 
 I maintain [Interactive Demo Engine](https://github.com/mdshishirhossain/interactive-demo-engine), a JavaScript SDK with TypeScript declarations. A demo can reach every screen and still trap a visitor in a loop. The [workflow audit](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/sdk/index.js) searches forward from the start and backward from possible endings to find these traps.
