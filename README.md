@@ -16,9 +16,13 @@ I’m a **full-stack developer** in Bangladesh. I work with Laravel, TypeScript,
 
 [View CV](https://mdshishirhossain.vercel.app/cv) · [Try the delivery demo](https://mdshishirhossain.github.io/interactive-demo-engine/#v1.parcel.Courier.step0.step1) · [Inspect the tests](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/test.js)
 
-### [RelayOps · Simulation Lab](https://relayops-vert.vercel.app/simulation)
+### [RelayOps](https://relayops-vert.vercel.app/product) · Multi-agent business operations
 
 What if a customer books the moment a callback is due? Replay 30 days in seconds, compare two dispatch policies and export a report across 50 simulated cases. Built by HopeHubTech and [Md. Shishir Hossain](https://mdshishirhossain.vercel.app/).
+
+[Simulation Lab](https://relayops-vert.vercel.app/simulation) · [Workflow Builder](https://relayops-vert.vercel.app/builder?demo) · [Knowledge Assistant](https://relayops-vert.vercel.app/knowledge?demo)
+
+In the [Operations Center](https://relayops-vert.vercel.app/operations?demo), filter for failed stages, inspect a run and compare workflow versions by latency, holds and reported tokens. The public demo uses fictional data.
 
 ### Open source
 
