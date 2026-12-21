@@ -16,6 +16,24 @@ I’m a **full-stack developer** in Bangladesh. I work with Laravel, TypeScript,
 
 [View CV](https://mdshishirhossain.vercel.app/cv) · [Try the delivery demo](https://mdshishirhossain.github.io/interactive-demo-engine/#v1.parcel.Courier.step0.step1) · [Inspect the tests](https://github.com/mdshishirhossain/interactive-demo-engine/blob/main/test.js)
 
+<a href="https://hopehubtech.com.bd/"><img src="assets/hopehub-feature.svg" width="100%" alt="HopeHub Tech — my featured product engineering work"></a>
+
+## [HopeHub Tech](https://hopehubtech.com.bd/) · Five live products
+
+I built a software studio website and five products around one question. **What can a visitor do before creating an account?** Each product offers a local tool first, then a private workspace for ongoing team work.
+
+| Open the product | Try it without signing in | Inside a workspace |
+| --- | --- | --- |
+| [Arc CRM](https://hopehubtech.com.bd/pipeline) | Calculate the opportunities needed for a sales target | Switch between the deal board and follow-up agenda |
+| [Relay](https://hopehubtech.com.bd/relay) | Mask common contact details | Triage requests and review AI drafts before approval |
+| [Wayline](https://hopehubtech.com.bd/freight) | Calculate a reorder point | Track receipts, transfers and overdue shipments |
+| [Canopy](https://hopehubtech.com.bd/signal) | Check a monthly CSV for missing periods | Explore 3, 6 and 12-month projections |
+| [Margin](https://hopehubtech.com.bd/folio) | Write and download a document locally | Review overlapping edits and restore earlier versions |
+
+**Engineering** · Next.js, TypeScript, Cloudflare Pages, D1 and Workers AI. Optional Google sign-in, single-use recovery codes and role-based access across all five products.
+
+[Engineering notes](projects/hopehub-tech.md) · [Explore the studio](https://hopehubtech.com.bd/work) · [AI consultant](https://hopehubtech.com.bd/ai-consultant)
+
 ### [RelayOps](https://relayops-vert.vercel.app/product) · Multi-agent business operations
 
 What if a customer books the moment a callback is due? Replay 30 days in seconds, compare two dispatch policies and export a report across 50 simulated cases. Built by HopeHubTech and [Md. Shishir Hossain](https://mdshishirhossain.vercel.app/).
@@ -34,6 +52,7 @@ I maintain [Interactive Demo Engine](https://github.com/mdshishirhossain/interac
 
 | Project | Engineering question | Evidence |
 | --- | --- | --- |
+| [HopeHub Tech](projects/hopehub-tech.md) | How can five tools share access and storage while keeping first-use tasks local? | [Explore the live products](https://hopehubtech.com.bd/products) and compare the workflows above. |
 | [NPI University website](projects/npiub-website.md) | How do you migrate years of university content without losing records? | Repeatable imports, reconciliation reports and a staged release. [Live website](https://npiub.edu.bd/) |
 | [Nirapod](projects/nirapod-survey.md) | How does a participant finish a survey after losing connectivity? | Local recovery, retry handling and supervised exports. Private fieldwork system. |
 | [UniBus Live](projects/unibus-live.md) | Which location should passengers see if two GPS feeds disagree? | Trip state and location source tracking. Android pilot for our final-year project. |
