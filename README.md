@@ -7,13 +7,13 @@
 </a>
 
 <p align="center">
-  <a href="https://mdshishirhossain.vercel.app/"><strong>Portfolio</strong></a> &nbsp; / &nbsp;
-  <a href="https://mdshishirhossain.vercel.app/cv">CV</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/md-shishir-hossain-8a7260196/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:mdshishirhossain3@gmail.com">Email</a>
+  <a href="https://mdshishirhossain.vercel.app/"><img src="assets/link-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://mdshishirhossain.vercel.app/cv"><img src="assets/link-cv.svg" height="38" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/md-shishir-hossain-8a7260196/"><img src="assets/link-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:mdshishirhossain3@gmail.com"><img src="assets/link-email.svg" height="38" alt="Email"></a>
 </p>
 
-I’m **Md. Shishir Hossain**, a full-stack developer based in Bangladesh. My projects include a university publishing system, a campus bus tracker and the [HopeHubTech website](#hopehubtech).
+<p align="center"><strong>Software Developer</strong> · Bangladesh</p>
 
 [Selected work](#selected-work) · [Automation](#automation) · [HopeHubTech](#hopehubtech) · [Open source](#open-source) · [Interactive lab](#interactive-lab)
 
