@@ -13,9 +13,9 @@
   <a href="mailto:mdshishirhossain3@gmail.com">Email</a>
 </p>
 
-I’m **Md. Shishir Hossain**, a full-stack developer based in Bangladesh. I build publishing tools, transport systems and workflow software at [HopeHubTech](https://hopehubtech.com.bd/).
+I’m **Md. Shishir Hossain**, a full-stack developer based in Bangladesh. My projects include a university publishing system, a campus bus tracker and the [HopeHubTech website](#hopehubtech).
 
-[Selected work](#selected-work) · [Automation](#automation) · [Studio](#studio) · [Open source](#open-source) · [Interactive lab](#interactive-lab)
+[Selected work](#selected-work) · [Automation](#automation) · [HopeHubTech](#hopehubtech) · [Open source](#open-source) · [Interactive lab](#interactive-lab)
 
 ## Selected work
 
@@ -47,23 +47,13 @@ I’m **Md. Shishir Hossain**, a full-stack developer based in Bangladesh. I bui
 
 [Read the offline workflow](projects/nirapod-survey.md)
 
-## Automation
+---
 
-### [RelayOps](https://relayops-vert.vercel.app/) · Agent workflows
+### HopeHubTech
 
-What if a customer books just as a callback becomes due? Compare two follow-up policies across 50 simulated cases, then inspect the stages of a run.
+<a href="https://hopehubtech.com.bd/"><img src="assets/hopehub-feature.svg" width="100%" alt="HopeHubTech website and five web tools"></a>
 
-[Simulation Lab](https://relayops-vert.vercel.app/simulation) · [Workflow Builder](https://relayops-vert.vercel.app/builder?demo) · [Knowledge Assistant](https://relayops-vert.vercel.app/knowledge?demo) · [Operations Center](https://relayops-vert.vercel.app/operations?demo)
-
-### KeelTally · Freight quotations
-
-A discount changes the margin on a freight quote. The calculator checks the revised price against a margin floor before allowing an internal estimate to be saved.
-
-## Studio
-
-<a href="https://hopehubtech.com.bd/"><img src="assets/hopehub-feature.svg" width="100%" alt="HopeHub Tech — my featured product engineering work"></a>
-
-I built a software studio website and five products around one question. **What can a visitor do before creating an account?** Each product offers a local tool first, then a private workspace for ongoing team work.
+I built the [HopeHubTech website](https://hopehubtech.com.bd/) and five web tools. I wanted visitors to try a real task before signing up. In Arc CRM, for example, you can enter a sales target and see how many opportunities you need.
 
 | Open the product | Try it without signing in | Inside a workspace |
 | --- | --- | --- |
@@ -75,7 +65,19 @@ I built a software studio website and five products around one question. **What 
 
 **Engineering** · Next.js, TypeScript, Cloudflare Pages, D1 and Workers AI. Optional Google sign-in, single-use recovery codes and role-based access across all five products.
 
-[Engineering notes](projects/hopehub-tech.md) · [Explore the studio](https://hopehubtech.com.bd/work) · [AI consultant](https://hopehubtech.com.bd/ai-consultant)
+[Engineering notes](projects/hopehub-tech.md) · [View the work](https://hopehubtech.com.bd/work) · [AI consultant](https://hopehubtech.com.bd/ai-consultant)
+
+## Automation
+
+### [RelayOps](https://relayops-vert.vercel.app/) · Agent workflows
+
+What if a customer books just as a callback becomes due? Compare two follow-up policies across 50 simulated cases, then inspect the stages of a run.
+
+[Simulation Lab](https://relayops-vert.vercel.app/simulation) · [Workflow Builder](https://relayops-vert.vercel.app/builder?demo) · [Knowledge Assistant](https://relayops-vert.vercel.app/knowledge?demo) · [Operations Center](https://relayops-vert.vercel.app/operations?demo)
+
+### KeelTally · Freight quotations
+
+A discount changes the margin on a freight quote. The calculator checks the revised price against a margin floor before allowing an internal estimate to be saved.
 
 ## Open source
 
