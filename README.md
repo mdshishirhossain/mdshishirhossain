@@ -51,9 +51,9 @@
 
 ### HopeHubTech
 
-<a href="https://hopehubtech.com.bd/"><img src="assets/hopehub-feature.svg" width="100%" alt="HopeHubTech website and five web tools"></a>
+<a href="https://hopehubtech.com.bd/"><img src="assets/hopehub-feature.svg" width="100%" alt="HopeHubTech website and selected web tools"></a>
 
-I built the [HopeHubTech website](https://hopehubtech.com.bd/) and five web tools. I wanted visitors to try a real task before signing up. In Arc CRM, for example, you can enter a sales target and see how many opportunities you need.
+I built the [HopeHubTech website](https://hopehubtech.com.bd/) and its [product directory](https://hopehubtech.com.bd/products). I wanted visitors to try a real task before signing up. In Arc CRM, for example, you can enter a sales target and see how many opportunities you need.
 
 | Open the product | Try it without signing in | Inside a workspace |
 | --- | --- | --- |
@@ -63,9 +63,9 @@ I built the [HopeHubTech website](https://hopehubtech.com.bd/) and five web tool
 | [Canopy](https://hopehubtech.com.bd/signal) | Check a monthly CSV for missing periods | Explore 3, 6 and 12-month projections |
 | [Margin](https://hopehubtech.com.bd/folio) | Write and download a document locally | Review overlapping edits and restore earlier versions |
 
-**Engineering** · Next.js, TypeScript, Cloudflare Pages, D1 and Workers AI. Optional Google sign-in, single-use recovery codes and role-based access across all five products.
+**Engineering** · Next.js, TypeScript, Cloudflare Pages, D1 and Workers AI. Optional Google sign-in, single-use recovery codes and role-based access across the five examples above.
 
-[Engineering notes](projects/hopehub-tech.md) · [View the work](https://hopehubtech.com.bd/work) · [AI consultant](https://hopehubtech.com.bd/ai-consultant)
+[Compare software quotes](https://hopehubtech.com.bd/compare-quotes) · [Engineering notes](projects/hopehub-tech.md) · [View the work](https://hopehubtech.com.bd/work) · [AI consultant](https://hopehubtech.com.bd/ai-consultant)
 
 ## Automation
 

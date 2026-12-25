@@ -24,6 +24,10 @@ Import a date, segment and value CSV. Compare monthly totals with a 3, 6 or 12-m
 
 Write locally or open a shared library. Review versions, recover older text and resolve overlapping edits before publishing.
 
+## Comparing two software quotes
+
+A $1,200 saving on the build disappears after eight months if support costs $150 more each month. Try [the cost calculator](https://hopehubtech.com.bd/compare-quotes) at six and twelve months to see the cheaper option switch. Amounts stay in the browser. The [client portal case study](https://hopehubtech.com.bd/studio-case) shows how an editable brief moves into review.
+
 ## Design decisions
 
 - A first visit starts in the browser. Tasks such as masking contact information or reading a CSV do not need a workspace.
