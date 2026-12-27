@@ -26,6 +26,8 @@ Write locally or open a shared library. Review versions, recover older text and 
 
 ## Comparing two software quotes
 
+Before comparing prices, give both suppliers the same acceptance test. The [software RFP template](https://hopehubtech.com.bd/software-rfp-template) offers three editable examples. For a tracking project, try the [UniBus pilot](https://hopehubtech.com.bd/transit) and ask how the proposed system handles a delayed location update.
+
 A $1,200 saving on the build disappears after eight months if support costs $150 more each month. Try [the cost calculator](https://hopehubtech.com.bd/compare-quotes) at six and twelve months to see the cheaper option switch. Amounts stay in the browser. The [client portal case study](https://hopehubtech.com.bd/studio-case) shows how an editable brief moves into review.
 
 ## Design decisions
