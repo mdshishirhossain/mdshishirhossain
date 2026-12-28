@@ -63,6 +63,18 @@ I built the [HopeHubTech website](https://hopehubtech.com.bd/) and its [product 
 | [Canopy](https://hopehubtech.com.bd/signal) | Check a monthly CSV for missing periods | Explore 3, 6 and 12-month projections |
 | [Margin](https://hopehubtech.com.bd/folio) | Write and download a document locally | Review overlapping edits and restore earlier versions |
 
+### HopeHubTech Desk · AI operations
+
+I built a bilingual review inbox for 15 AI roles. The owner can assign a brief, schedule recurring work and inspect the evidence behind each draft.
+
+| Example task | What the owner checks |
+| --- | --- |
+| Review a service page | Compare the proposed title with the page and its search data |
+| Draft a buyer guide | Check the example, edit the text and decide whether to publish |
+| Propose a supported code change | Inspect the GitHub draft pull request and preview before deciding whether to merge |
+
+Desk is an in-house tool. Its review queue stays private. [Read the engineering case study](https://mdshishirhossain.vercel.app/hopehub-tech).
+
 **Engineering** · Next.js, TypeScript, Cloudflare Pages, D1 and Workers AI. Optional Google sign-in, single-use recovery codes and role-based access across the five examples above.
 
 [Compare software quotes](https://hopehubtech.com.bd/compare-quotes) · [Engineering notes](projects/hopehub-tech.md) · [View the work](https://hopehubtech.com.bd/work) · [AI consultant](https://hopehubtech.com.bd/ai-consultant)
